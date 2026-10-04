@@ -1,0 +1,7 @@
+{
+  "titulo": "[Titular de la noticia de ejemplo]",
+  "fecha": "2026-10-01",
+  "resumen": "[Entradilla de una o dos frases.]",
+  "cuerpo": "[Primer párrafo de la noticia.]\n\n[Segundo párrafo.]\n\n> [Cita destacada opcional.]",
+  "etiquetas": ["[Etiqueta]"]
+}

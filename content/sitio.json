@@ -1,0 +1,75 @@
+{
+  "nombreCorto": "LEAT",
+  "nombreCompleto": "[Nombre completo del grupo de investigación]",
+  "lema": "[Frase corta que resuma la misión del grupo. Una o dos líneas.]",
+  "descripcion": "[Párrafo de presentación del grupo: qué investigáis, con qué enfoque y para qué. Este texto aparece en grande en la portada, así que mejor que sea breve (2-3 frases).]",
+  "universidad": "Universidad Rey Juan Carlos",
+  "universidadCorta": "URJC",
+  "departamento": "[Departamento]",
+  "escuela": "[Escuela / Facultad]",
+  "direccion": ["[Dirección, línea 1]", "[CP Ciudad, Provincia]"],
+  "email": "leat@urjc.es",
+  "telefono": "",
+  "mapaEmbed": "",
+  "redes": {
+    "linkedin": "",
+    "x": "",
+    "youtube": "",
+    "github": ""
+  },
+  "navegacion": [
+    { "pagina": "investigacion", "titulo": "Investigación" },
+    { "pagina": "proyectos", "titulo": "Proyectos" },
+    { "pagina": "equipo", "titulo": "Equipo" },
+    { "pagina": "publicaciones", "titulo": "Publicaciones" },
+    { "pagina": "instalaciones", "titulo": "Instalaciones" },
+    { "pagina": "noticias", "titulo": "Noticias" },
+    { "pagina": "unete", "titulo": "Únete" },
+    { "pagina": "contacto", "titulo": "Contacto" }
+  ],
+  "paginas": {
+    "investigacion": {
+      "antetitulo": "Investigación",
+      "titulo": "Líneas de investigación",
+      "intro": "[Texto introductorio de la sección de investigación.]"
+    },
+    "proyectos": {
+      "antetitulo": "Proyectos",
+      "titulo": "Proyectos de investigación",
+      "intro": "[Texto introductorio: proyectos competitivos, contratos con empresa, etc.]"
+    },
+    "equipo": {
+      "antetitulo": "Personas",
+      "titulo": "Equipo",
+      "intro": "[Texto introductorio sobre el equipo.]"
+    },
+    "publicaciones": {
+      "antetitulo": "Producción científica",
+      "titulo": "Publicaciones",
+      "intro": "[Texto introductorio. Puedes enlazar a perfiles colectivos, p. ej. Google Scholar.]"
+    },
+    "instalaciones": {
+      "antetitulo": "Laboratorios",
+      "titulo": "Instalaciones y equipamiento",
+      "intro": "[Texto introductorio sobre los laboratorios y el equipamiento.]"
+    },
+    "noticias": {
+      "antetitulo": "Actualidad",
+      "titulo": "Noticias",
+      "intro": ""
+    },
+    "unete": {
+      "antetitulo": "Únete",
+      "titulo": "Trabaja con nosotros",
+      "intro": "[Texto sobre TFG, TFM, doctorado y contratos.]",
+      "llamada": "¿Quieres investigar con nosotros?",
+      "candidatura": "**¿No ves tu oferta?** Escríbenos a [leat@urjc.es](mailto:leat@urjc.es) con tu CV y una breve carta de motivación."
+    },
+    "contacto": {
+      "antetitulo": "Contacto",
+      "titulo": "Hablemos",
+      "intro": "[Texto de contacto: colaboraciones, empresas, estudiantes…]",
+      "comoLlegar": ""
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "titulo": "[Título completo del proyecto]",
+  "acronimo": "ACRÓNIMO",
+  "resumen": "[Resumen del proyecto en dos o tres frases. Aparece en las tarjetas.]",
+  "descripcion": "[Descripción detallada del proyecto.]\n\n## [Subapartado]\n\n[Más texto…]",
+  "objetivos": ["[Objetivo 1]", "[Objetivo 2]", "[Objetivo 3]"],
+  "inicio": "2025-01-01",
+  "fin": "2027-12-31",
+  "financiador": "[Entidad financiadora]",
+  "programa": "[Programa / convocatoria]",
+  "referencia": "[REF-0000-0000]",
+  "presupuesto": "[000.000 €]",
+  "ip": ["investigador-ejemplo"],
+  "miembros": ["investigador-ejemplo", "doctorando-ejemplo"],
+  "lineas": ["linea-1"],
+  "socios": [{ "nombre": "[Socio 1]", "web": "" }, "[Socio 2]"],
+  "agradecimiento": "[Texto de agradecimiento que exija la convocatoria.]",
+  "destacado": true
+}

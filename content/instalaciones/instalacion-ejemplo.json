@@ -1,0 +1,14 @@
+{
+  "nombre": "[Nombre de la instalación]",
+  "tipo": "[Laboratorio / Equipo / Software]",
+  "resumen": "[Resumen de la instalación.]",
+  "descripcion": "[Descripción de capacidades y usos.]",
+  "imagen": "",
+  "especificaciones": [
+    { "nombre": "[Parámetro]", "valor": "[valor]" },
+    { "nombre": "[Parámetro]", "valor": "[valor]" },
+    { "nombre": "[Parámetro]", "valor": "[valor]" }
+  ],
+  "ubicacion": "[Campus, edificio]",
+  "orden": 1
+}

@@ -1,0 +1,9 @@
+{
+  "nombre": "Nombre Apellido",
+  "nombreCita": "N. Apellido2",
+  "cargo": "[Doctorando/a · Programa de Doctorado]",
+  "categoria": "doctorandos",
+  "orden": 10,
+  "lineas": ["linea-3"],
+  "bio": "[Tema de tesis y biografía breve.]"
+}

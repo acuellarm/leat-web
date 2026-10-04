@@ -1,0 +1,9 @@
+{
+  "titulo": "[Línea de investigación 1]",
+  "resumen": "[Resumen de una o dos frases de la línea.]",
+  "descripcion": "[Descripción detallada de la línea. Admite **negrita**, *cursiva*, [enlaces](https://www.urjc.es) y listas.]\n\n- [Tema 1]\n- [Tema 2]\n- [Tema 3]",
+  "icono": "plane",
+  "imagen": "",
+  "palabrasClave": ["[palabra clave]", "[palabra clave]"],
+  "orden": 1
+}
