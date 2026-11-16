@@ -1,7 +1,7 @@
 {
-  "titulo": "[Línea de investigación 2]",
-  "resumen": "[Resumen de una o dos frases de la línea.]",
-  "descripcion": "[Descripción detallada de la línea.]",
-  "icono": "rocket",
+  "titulo": { "en": "Wind Tunnel Testing", "es": "Ensayos en túnel de viento" },
+  "resumen": { "en": "[One or two sentence summary of the line.]", "es": "[Resumen de una o dos frases de la línea.]" },
+  "descripcion": { "en": "[Detailed description of the line.]", "es": "[Descripción detallada de la línea.]" },
+  "icono": "wind",
   "orden": 2
 }

@@ -1,0 +1,71 @@
+{
+  "nombre": "Carlos Ávila Catalán",
+  "nombreCita": "C. Ávila",
+  "nombresCita": ["C. Ávila Catalán"],
+  "cargo": { "en": "PhD Researcher", "es": "Investigador predoctoral" },
+  "categoria": "doctorandos",
+  "directoresTesis": ["jorge-saavedra-garcia"],
+  "foto": "",
+  "email": "carlos.avila@urjc.es",
+  "resumen": {
+    "en": "Carlos works on *aero-engine cycle optimisation*. His PhD explores modified Joule-Humphrey cycles with a third stream and rotating detonation combustors as a reheat stage, to make turbofans more efficient and cut CO₂ emissions in air transport.",
+    "es": "Carlos trabaja en la *optimización de ciclos de aerorreactores*. Su tesis explora ciclos Joule-Humphrey modificados con un tercer flujo y cámaras de detonación rotativa como etapa de recalentamiento, para mejorar la eficiencia de los turbofanes y reducir las emisiones de CO₂ del transporte aéreo."
+  },
+  "lineas": [],
+  "intereses": [
+    { "en": "Aero-engine cycles", "es": "Ciclos de aerorreactores" },
+    { "en": "Gas turbines", "es": "Turbinas de gas" },
+    { "en": "Rotating detonation combustion", "es": "Combustión por detonación rotativa" },
+    { "en": "Multi-objective optimisation", "es": "Optimización multiobjetivo" },
+    { "en": "Mixed-integer nonlinear programming (MINLP)", "es": "Programación entera mixta no lineal (MINLP)" },
+    { "en": "Aerothermodynamics", "es": "Aerotermodinámica" }
+  ],
+  "scholar": "https://scholar.google.com/citations?user=9qt_qQ0AAAAJ",
+  "orcid": "0009-0005-4090-7525",
+  "institucional": "https://servicios.urjc.es/pdi/ver/carlos.avila",
+  "bio": {
+    "en": "Carlos Ávila is a PhD researcher at the Fuenlabrada School of Engineering (EIF), Universidad Rey Juan Carlos. He holds a BSc in Aerospace Engineering in Aerospace Vehicles and an MSc in Aeronautical Engineering from URJC, where he received the award for the best academic record of his class.\n\nHis research combines computational models of aerothermodynamic cycles with mathematical optimisation, such as nonlinear and mixed-integer nonlinear programming (NLP and MINLP), to solve multi-objective design problems in propulsion and energy systems. He has presented his results at ASME Turbo Expo, one of the leading international conferences on turbomachinery and aircraft propulsion.\n\nHe also has experimental experience at the **Laboratorio de Experimentación Aero Termodinámica (LEAT)**, where he has helped commission test facilities and instrument experiments. He did a research stay at FIDAMC, working on composite materials and aerospace structures.",
+    "es": "Carlos Ávila es investigador predoctoral en la Escuela de Ingeniería de Fuenlabrada (EIF) de la Universidad Rey Juan Carlos. Es graduado en Ingeniería Aeroespacial en Vehículos Aeroespaciales y Máster en Ingeniería Aeronáutica por la URJC, donde obtuvo el premio al mejor expediente académico de su promoción.\n\nSu investigación combina modelos computacionales de ciclos aerotermodinámicos con técnicas de optimización matemática, como la programación no lineal y la entera mixta no lineal (NLP y MINLP), para resolver problemas de diseño multiobjetivo en sistemas de propulsión y energéticos. Ha presentado sus resultados en ASME Turbo Expo, uno de los congresos internacionales de referencia en turbomaquinaria y propulsión aeronáutica.\n\nTiene además experiencia experimental en el **Laboratorio de Experimentación Aero Termodinámica (LEAT)**, donde ha participado en la puesta en marcha de instalaciones experimentales y en la instrumentación de ensayos. Ha realizado una estancia de investigación en FIDAMC, en proyectos de materiales compuestos y estructuras aeroespaciales."
+  },
+  "publicacionesSeleccionadas": ["2026-avila-branch-and-bound-gas-turbines", "2025-avila-joule-humphrey-turbo-expo"],
+  "proyectosExternos": [
+    {
+      "titulo": "Optimización Asistida por IA para la Planificación y Gestión del Transporte Intermodal Social y Ambientalmente Responsable",
+      "financiador": "Universidad Rey Juan Carlos",
+      "periodo": "2026",
+      "referencia": "2025/SOLCON-160773"
+    }
+  ],
+  "trayectoria": [
+    {
+      "seccion": { "en": "Education", "es": "Formación" },
+      "items": [
+        {
+          "periodo": { "en": "In progress", "es": "En curso" },
+          "titulo": { "en": "PhD", "es": "Doctorado" },
+          "lugar": "Universidad Rey Juan Carlos",
+          "detalle": { "en": "Optimisation of thermodynamic cycles for aircraft propulsion", "es": "Optimización de ciclos termodinámicos aplicados a la propulsión aeronáutica" }
+        },
+        {
+          "titulo": { "en": "MSc in Aeronautical Engineering", "es": "Máster en Ingeniería Aeronáutica" },
+          "lugar": "Universidad Rey Juan Carlos",
+          "detalle": { "en": "Award for the best academic record of his class", "es": "Premio al mejor expediente académico de su promoción" }
+        },
+        {
+          "titulo": { "en": "BSc in Aerospace Engineering in Aerospace Vehicles", "es": "Grado en Ingeniería Aeroespacial en Vehículos Aeroespaciales" },
+          "lugar": "Universidad Rey Juan Carlos"
+        }
+      ]
+    },
+    {
+      "seccion": { "en": "Research stays", "es": "Estancias de investigación" },
+      "items": [
+        {
+          "titulo": "FIDAMC",
+          "lugar": { "en": "Foundation for the Research, Development and Application of Composite Materials", "es": "Fundación para la Investigación, Desarrollo y Aplicación de Materiales Compuestos" },
+          "detalle": { "en": "Composite materials and aerospace structures", "es": "Materiales compuestos y estructuras aeroespaciales" }
+        }
+      ]
+    }
+  ]
+}

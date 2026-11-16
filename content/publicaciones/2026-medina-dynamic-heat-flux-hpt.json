@@ -1,0 +1,13 @@
+{
+  "tipo": "articulo",
+  "titulo": "Dynamic heat flux analysis in a high-pressure turbine",
+  "autores": ["N. Medina", "J. Saavedra", "G. Paniagua", "F. Lozano"],
+  "anio": 2026,
+  "medio": "International Journal of Thermal Sciences",
+  "volumen": "225",
+  "paginas": "110724",
+  "doi": "10.1016/j.ijthermalsci.2026.110724",
+  "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5BUbYfUAAAAJ&citation_for_view=5BUbYfUAAAAJ:blknAaTinKkC",
+  "personas": ["nicolas-medina-tomas", "jorge-saavedra-garcia"],
+  "proyectos": []
+}

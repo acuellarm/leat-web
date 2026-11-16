@@ -1,6 +1,8 @@
 // Punto de entrada: pinta cabecera/pie y carga el módulo de la página
-// indicado en <body data-page="...">.
-import { getSite, getBibtex, toast, esc } from './core.js';
+// indicado en <body data-page="...">. Al cambiar de idioma se vuelve a
+// pintar todo sin recargar la página.
+import { getSite, getBibtex, toast, esc, t } from './core.js';
+import { syncUrl } from './i18n.js';
 import { renderLayout } from './layout.js';
 
 const pages = {
@@ -21,27 +23,43 @@ const pages = {
 
 const app = document.getElementById('app');
 const page = document.body.dataset.page || 'inicio';
+let cleanup = null; // función que devuelve una página para liberar recursos (p. ej. la animación)
 
-try {
-  const site = await getSite();
-  renderLayout(site, page);
-  const mod = await (pages[page] || pages[404])();
-  await mod.default(app, site);
-  document.body.classList.toggle('dark-top', !!app.querySelector(':scope > .hero, :scope > .page-head, :scope > article > .detail-hero, :scope > .detail-hero'));
-  if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
-} catch (err) {
-  console.error(err);
-  const local = location.protocol === 'file:';
-  app.innerHTML = `<section class="section"><div class="wrap narrow"><div class="empty">
-    <p><strong>No se ha podido cargar el contenido.</strong></p>
-    <p class="muted">${
-      local
-        ? 'Has abierto el fichero directamente desde el disco y el navegador bloquea la carga de los JSON. Mira la web publicada en GitHub Pages o ábrela con la extensión <em>Live Server</em> de VS Code.'
-        : `Revisa que los JSON de <code>content/</code> sean válidos. Detalle: <code>${esc(err.message)}</code>`
-    }</p></div></div></section>`;
+async function render() {
+  if (typeof cleanup === 'function') cleanup();
+  cleanup = null;
+  try {
+    const site = await getSite();
+    renderLayout(site, page);
+    const mod = await (pages[page] || pages[404])();
+    cleanup = await mod.default(app, site);
+    document.body.classList.toggle(
+      'dark-top',
+      !!app.querySelector(':scope > .hero, :scope > .page-head, :scope > article > .detail-hero, :scope > .detail-hero')
+    );
+  } catch (err) {
+    console.error(err);
+    const local = location.protocol === 'file:';
+    app.innerHTML = `<section class="section"><div class="wrap narrow"><div class="empty">
+      <p><strong>${t('err.load')}</strong></p>
+      <p class="muted">${local ? t('err.file') : t('err.json', esc(err.message))}</p>
+    </div></div></section>`;
+  }
 }
+
+syncUrl();
+await render();
 app.classList.add('ready');
+if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
 observeReveal();
+
+// Cambio de idioma: se repinta conservando la posición de scroll y sin repetir animaciones.
+document.addEventListener('langchange', async () => {
+  const y = window.scrollY;
+  await render();
+  app.querySelectorAll('.reveal').forEach((el) => el.classList.add('in'));
+  window.scrollTo({ top: y, behavior: 'instant' });
+});
 
 // Animación de aparición al hacer scroll (se reactiva cuando una página re-renderiza).
 function observeReveal() {
@@ -62,8 +80,8 @@ document.addEventListener('click', async (e) => {
   const bib = getBibtex(btn.dataset.cite);
   try {
     await navigator.clipboard.writeText(bib);
-    toast('BibTeX copiado al portapapeles');
+    toast(t('bib.copied'));
   } catch {
-    prompt('Copia la referencia BibTeX:', bib);
+    prompt(t('bib.prompt'), bib);
   }
 });

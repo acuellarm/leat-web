@@ -1,10 +1,10 @@
 {
-  "titulo": "",
+  "titulo": { "en": "", "es": "" },
   "fecha": "2026-01-31",
-  "resumen": "",
-  "cuerpo": "",
+  "resumen": { "en": "", "es": "" },
+  "cuerpo": { "en": "", "es": "" },
   "imagen": "",
-  "etiquetas": [],
+  "etiquetas": [{ "en": "", "es": "" }],
   "enlace": "",
   "proyecto": ""
 }

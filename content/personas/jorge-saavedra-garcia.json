@@ -1,0 +1,151 @@
+{
+  "nombre": "Jorge Saavedra García",
+  "nombreCita": "J. Saavedra",
+  "nombresCita": ["J. Saavedra García"],
+  "cargo": { "en": "Head of the Lab · Associate Professor", "es": "Director del laboratorio · Profesor Titular de Universidad" },
+  "categoria": "direccion",
+  "foto": "",
+  "email": "jorge.saavedra@urjc.es",
+  "telefono": "",
+  "despacho": "",
+  "web": "",
+  "resumen": {
+    "en": "Jorge works on *experimental and numerical aerothermodynamics*. He leads research on active flow control to modulate aerodynamic performance and works on new operating cycles for aero engines and on the integration of propulsion systems.",
+    "es": "Jorge trabaja en *aerotermodinámica experimental y numérica*. Dirige proyectos de control de flujo activo para modular las características aerodinámicas y trabaja en nuevos ciclos de operación para aerorreactores y en la integración de sistemas propulsivos."
+  },
+  "lineas": [],
+  "intereses": [
+    { "en": "Experimental aerothermodynamics", "es": "Aerotermodinámica experimental" },
+    { "en": "Computational methods for turbulent flows", "es": "Métodos computacionales para flujos turbulentos" },
+    { "en": "Active flow control", "es": "Control activo de flujo" },
+    { "en": "High-lift devices", "es": "Elementos hipersustentadores" },
+    { "en": "Compressible and hypersonic flows", "es": "Flujos compresibles e hipersónicos" },
+    { "en": "Heat transfer in turbines", "es": "Transferencia de calor en turbinas" },
+    { "en": "Aero-engine cycles", "es": "Ciclos de aerorreactores" },
+    { "en": "Propulsion system integration", "es": "Integración de sistemas propulsivos" },
+    { "en": "Aeroelasticity", "es": "Aeroelasticidad" }
+  ],
+  "scholar": "https://scholar.google.com/citations?user=5BUbYfUAAAAJ",
+  "orcid": "0000-0002-5914-4397",
+  "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57190495963",
+  "institucional": "https://servicios.urjc.es/pdi/ver/jorge.saavedra",
+  "metricas": [
+    { "nombre": { "en": "Citations", "es": "Citas" }, "valor": "296" },
+    { "nombre": { "en": "h-index", "es": "Índice h" }, "valor": "10" },
+    { "nombre": { "en": "Publications", "es": "Publicaciones" }, "valor": "39" }
+  ],
+  "metricasNota": {
+    "en": "Source: Scopus, as listed on his URJC profile, November 2026.",
+    "es": "Fuente: Scopus, según su ficha de la URJC, noviembre de 2026."
+  },
+  "bio": {
+    "en": "Jorge Saavedra is an Associate Professor (*Profesor Titular de Universidad*) in **Aerospace Engineering** at Universidad Rey Juan Carlos, where he has taught since 2019. He heads the **Laboratorio de Experimentación Aero Termodinámica (LEAT)** and is a member of the **Aerospace Systems and Transport Research Group (GISAT-ASTRG)**.\n\nHis research covers experimental and numerical aerothermodynamics, from computational tools for turbulent flows to subsonic, transonic and hypersonic experiments. At Purdue University he led the design and construction of a compressible-flow wind tunnel. After his PhD on flow control under adverse pressure gradients, a fellowship from the US Department of Energy allowed him to develop a non-intrusive method to characterise heat transfer in high-pressure turbines.\n\nOn the Fuenlabrada campus he led the design and commissioning of an aerothermodynamic test facility that covers Reynolds numbers from 50,000 to 1,500,000 and Mach numbers from 0.05 to 3. He now leads projects on active flow control and co-leads work on new operating cycles for more efficient aero engines.",
+    "es": "Jorge Saavedra es Profesor Titular de Universidad en el área de **Ingeniería Aeroespacial** de la Universidad Rey Juan Carlos, donde imparte docencia desde 2019. Dirige el **Laboratorio de Experimentación Aero Termodinámica (LEAT)** y forma parte del **Grupo de Investigación en Sistemas Aeroespaciales y Transporte (GISAT-ASTRG)**.\n\nSu investigación abarca la aerotermodinámica experimental y numérica, desde herramientas computacionales para flujos turbulentos hasta ensayos en régimen subsónico, transónico e hipersónico. En la Purdue University lideró el diseño y la construcción de un túnel de viento de flujo compresible. Tras doctorarse con una tesis sobre control de flujo con gradiente de presión adverso, una beca del United States Department of Energy le permitió desarrollar una metodología no intrusiva para caracterizar la transferencia de calor en turbinas de alta presión.\n\nEn el campus de Fuenlabrada ha liderado el diseño y la puesta en marcha de una instalación experimental aerotermodinámica que cubre números de Reynolds entre 50.000 y 1.500.000 y números de Mach entre 0,05 y 3. Actualmente dirige proyectos de control de flujo activo y codirige trabajos sobre nuevos ciclos de operación para aerorreactores más eficientes."
+  },
+  "publicacionesSeleccionadas": [
+    "2026-avila-branch-and-bound-gas-turbines", "2026-lucas-gurney-flaps-wind-energy", "2026-medina-dynamic-heat-flux-hpt",
+    {
+      "tipo": "articulo",
+      "titulo": "Combined Joule-Humphrey-Recuperator Cycle: Performance and Parametric Analysis Evaluation Toward More Efficient Air Transportation",
+      "autores": ["J. Saavedra", "L. Cadarso"],
+      "anio": 2023,
+      "medio": "Journal of Engineering for Gas Turbines and Power",
+      "volumen": "146",
+      "numero": "2",
+      "paginas": "021014",
+      "doi": "10.1115/1.4063536"
+    },
+    {
+      "tipo": "articulo",
+      "titulo": "Experimental analysis of Reynolds effect on flow detachment and sudden flow release on a wall-mounted hump",
+      "autores": ["J. Saavedra", "G. Paniagua"],
+      "anio": 2021,
+      "medio": "Experimental Thermal and Fluid Science",
+      "volumen": "126",
+      "paginas": "110398",
+      "doi": "10.1016/j.expthermflusci.2021.110398"
+    },
+    {
+      "tipo": "articulo",
+      "titulo": "On the transient response of the turbulent boundary layer inception in compressible flows",
+      "autores": ["J. Saavedra", "G. Paniagua", "S. Lavagnoli"],
+      "anio": 2018,
+      "medio": "Journal of Fluid Mechanics",
+      "volumen": "850",
+      "paginas": "1117–1141",
+      "doi": "10.1017/jfm.2018.502"
+    }
+  ],
+  "proyectosExternos": [
+    {
+      "titulo": "Optimización Asistida por IA para la Planificación y Gestión del Transporte Intermodal Social y Ambientalmente Responsable",
+      "descripcion": { "en": "Co-principal investigator", "es": "Coinvestigador principal" },
+      "financiador": "Universidad Rey Juan Carlos",
+      "periodo": "2026",
+      "referencia": "2025/SOLCON-160773"
+    },
+    {
+      "titulo": "Técnicas analíticas para la transición hacia una planificación, gestión y control sostenibles de la movilidad en transporte aéreo",
+      "financiador": "Agencia Estatal de Investigación",
+      "periodo": "2021–2026",
+      "referencia": "PID2020-112967GB-C33"
+    },
+    {
+      "titulo": "Conocimiento de la situación espacial y sostenibilidad del entorno orbital terrestre",
+      "financiador": "Agencia Estatal de Investigación",
+      "periodo": "2021–2023",
+      "referencia": "PID2020-112576GB-C22"
+    }
+  ],
+  "trayectoria": [
+    {
+      "seccion": { "en": "Experience", "es": "Experiencia" },
+      "items": [
+        {
+          "titulo": { "en": "Head of the Lab", "es": "Director del laboratorio" },
+          "lugar": "Laboratorio de Experimentación Aero Termodinámica (LEAT)"
+        },
+        {
+          "titulo": { "en": "Associate Professor", "es": "Profesor Titular de Universidad" },
+          "lugar": { "en": "Universidad Rey Juan Carlos · Fuenlabrada School of Engineering (EIF)", "es": "Universidad Rey Juan Carlos · Escuela de Ingeniería de Fuenlabrada (EIF)" },
+          "detalle": { "en": "Aerospace Engineering · Full-time faculty since 2019", "es": "Área de Ingeniería Aeroespacial · Profesor a tiempo completo desde 2019" }
+        },
+        {
+          "titulo": { "en": "Coordinator of the BSc in Aerospace Engineering", "es": "Coordinador del Grado en Ingeniería Aeroespacial" },
+          "lugar": { "en": "Fuenlabrada School of Engineering (EIF)", "es": "Escuela de Ingeniería de Fuenlabrada (EIF)" }
+        }
+      ]
+    },
+    {
+      "seccion": { "en": "Research career", "es": "Trayectoria investigadora" },
+      "items": [
+        {
+          "titulo": { "en": "Research fellowship, United States Department of Energy", "es": "Beca de investigación del United States Department of Energy" },
+          "detalle": { "en": "Non-intrusive heat transfer characterisation in high-pressure turbines", "es": "Caracterización no intrusiva de la transferencia de calor en turbinas de alta presión" }
+        },
+        {
+          "titulo": "Purdue University",
+          "lugar": { "en": "West Lafayette, Indiana, USA", "es": "West Lafayette, Indiana, EE. UU." },
+          "detalle": { "en": "Led the design and construction of a compressible-flow wind tunnel", "es": "Lideró el diseño y la construcción de un túnel de viento de flujo compresible" }
+        },
+        {
+          "titulo": { "en": "PhD", "es": "Doctorado" },
+          "detalle": { "en": "Flow control in adverse pressure gradient configurations", "es": "Control de flujo en configuraciones con gradiente de presión adverso" }
+        }
+      ]
+    },
+    {
+      "seccion": { "en": "Affiliations", "es": "Afiliaciones" },
+      "items": [
+        {
+          "titulo": "GISAT-ASTRG",
+          "lugar": { "en": "Aerospace Systems and Transport Research Group", "es": "Grupo de Investigación en Sistemas Aeroespaciales y Transporte" }
+        },
+        {
+          "titulo": "TRENDS",
+          "lugar": { "en": "Research Centre for Transport and Data Science in Networks", "es": "Centro de Investigación en Transporte y Ciencia de Datos en Redes" }
+        }
+      ]
+    }
+  ]
+}

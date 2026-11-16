@@ -1,0 +1,120 @@
+{
+  "nombre": "Agustín Villa Ortiz",
+  "nombreCita": "A. Villa",
+  "nombresCita": ["A. Villa Ortiz"],
+  "cargo": { "en": "Associate Professor", "es": "Profesor Permanente Laboral" },
+  "categoria": "profesorado",
+  "foto": "",
+  "email": "agustin.villa@urjc.es",
+  "resumen": {
+    "en": "Agustín works on *computational fluid dynamics* and turbulence modelling, with a focus on heat transfer. He simulates flows and energy transfer of interest to the aerospace industry.",
+    "es": "Agustín trabaja en *mecánica de fluidos computacional* y modelado de turbulencia, con especial atención a la transferencia de calor. Simula flujos y transferencia de energía de interés para la industria aeroespacial."
+  },
+  "lineas": [],
+  "intereses": [
+    { "en": "Computational fluid dynamics", "es": "Mecánica de fluidos computacional" },
+    { "en": "Turbulence modelling (RANS, LES)", "es": "Modelado de turbulencia (RANS, LES)" },
+    { "en": "Turbulent heat transfer", "es": "Transferencia de calor turbulenta" },
+    { "en": "Natural convection", "es": "Convección natural" },
+    { "en": "Liquid-metal thermal hydraulics", "es": "Termohidráulica de metales líquidos" },
+    "OpenFOAM"
+  ],
+  "scholar": "https://scholar.google.com/citations?user=6Kvh-1EAAAAJ",
+  "orcid": "0000-0002-4363-7074",
+  "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57203640559",
+  "institucional": "https://servicios.urjc.es/pdi/ver/agustin.villa",
+  "bio": {
+    "en": "Agustín Villa is an Associate Professor (*Profesor Permanente Laboral*) in **Aerospace Engineering** at Universidad Rey Juan Carlos, where he has taught since 2019.\n\nHis research focuses on computational fluid dynamics and turbulence modelling for heat transfer. He received his PhD from Université catholique de Louvain in 2020, in collaboration with the von Karman Institute. During his doctorate he worked on RANS models for natural convection and turbulent heat transfer in low-Prandtl fluids such as liquid metals, within two Horizon 2020 projects for the nuclear industry. At URJC he works with the group on the simulation of flows and energy transfer for aerospace applications.",
+    "es": "Agustín Villa es Profesor Permanente Laboral en el área de **Ingeniería Aeroespacial** de la Universidad Rey Juan Carlos, donde imparte docencia desde 2019.\n\nSu investigación se centra en la mecánica de fluidos computacional y el modelado de turbulencia aplicado a la transferencia de calor. Se doctoró en 2020 por la Université catholique de Louvain, en colaboración con el von Karman Institute. Durante el doctorado trabajó en modelos RANS para la convección natural y la transferencia de calor turbulenta en fluidos de bajo número de Prandtl, como los metales líquidos, dentro de dos proyectos Horizon 2020 para la industria nuclear. En la URJC trabaja con el grupo en la simulación de flujos y transferencia de energía de interés aeroespacial."
+  },
+  "publicacionesSeleccionadas": [
+    "2026-medina-active-flow-control-s809", "2023-saavedra-thermal-sensor-placement",
+    {
+      "tipo": "articulo",
+      "titulo": "RANS thermal modelling of a natural convection boundary layer at low Prandtl number",
+      "autores": ["A. Villa Ortiz", "L. Koloszar"],
+      "anio": 2023,
+      "medio": "Computers & Fluids",
+      "volumen": "254",
+      "paginas": "105809",
+      "doi": "10.1016/j.compfluid.2023.105809"
+    },
+    {
+      "tipo": "articulo",
+      "titulo": "Application of numerical transition control method to enhance turbulence in a natural convection boundary layer over a vertical heated plate",
+      "autores": ["A. Villa Ortiz", "L. Koloszar"],
+      "anio": 2020,
+      "medio": "Computers & Fluids",
+      "volumen": "199",
+      "paginas": "104417",
+      "doi": "10.1016/j.compfluid.2019.104417"
+    },
+    {
+      "tipo": "articulo",
+      "titulo": "Status and perspectives of turbulent heat transfer modelling in low-Prandtl number fluids",
+      "autores": ["A. Shams", "A. De Santis", "L. Koloszar", "A. Villa Ortiz", "C. Narayanan"],
+      "anio": 2019,
+      "medio": "Nuclear Engineering and Design",
+      "volumen": "353",
+      "paginas": "110220",
+      "doi": "10.1016/j.nucengdes.2019.110220"
+    }
+  ],
+  "proyectosExternos": [
+    {
+      "titulo": "Modelos Aerotermoquímicos para Combustión de Aerosoles No Diluidos",
+      "financiador": "Universidad Rey Juan Carlos",
+      "periodo": "2026",
+      "referencia": "2025/SOLCON-158526"
+    },
+    {
+      "titulo": "Técnicas analíticas para la transición hacia una planificación, gestión y control sostenibles de la movilidad en transporte aéreo",
+      "financiador": "Agencia Estatal de Investigación",
+      "periodo": "2021–2026",
+      "referencia": "PID2020-112967GB-C33"
+    },
+    {
+      "titulo": "Aprendiendo a ser Autónomos: El Aprendizaje Automático y los Sistemas de Guiado, Navegación y Control (GNC) Aeroespaciales",
+      "financiador": "Comunidad de Madrid",
+      "periodo": "2020–2022"
+    }
+  ],
+  "trayectoria": [
+    {
+      "seccion": { "en": "Experience", "es": "Experiencia" },
+      "items": [
+        {
+          "periodo": { "en": "2019–Present", "es": "2019–actualidad" },
+          "titulo": { "en": "Faculty member, Aerospace Engineering", "es": "Profesor del área de Ingeniería Aeroespacial" },
+          "lugar": { "en": "Universidad Rey Juan Carlos · Fuenlabrada School of Engineering (EIF)", "es": "Universidad Rey Juan Carlos · Escuela de Ingeniería de Fuenlabrada (EIF)" },
+          "detalle": { "en": "Currently Associate Professor (Profesor Permanente Laboral)", "es": "Actualmente Profesor Permanente Laboral" }
+        }
+      ]
+    },
+    {
+      "seccion": { "en": "Education", "es": "Formación" },
+      "items": [
+        {
+          "periodo": "2020",
+          "titulo": { "en": "PhD", "es": "Doctorado" },
+          "lugar": "Université catholique de Louvain",
+          "detalle": { "en": "In collaboration with the von Karman Institute for Fluid Dynamics", "es": "En colaboración con el von Karman Institute for Fluid Dynamics" }
+        },
+        {
+          "titulo": "Research Master in Fluid Dynamics",
+          "lugar": "von Karman Institute for Fluid Dynamics"
+        },
+        {
+          "periodo": "2013",
+          "titulo": { "en": "Industrial Engineering", "es": "Ingeniero Industrial" },
+          "lugar": "Universidad Politécnica de Cartagena"
+        },
+        {
+          "periodo": "2010",
+          "titulo": { "en": "Industrial Technical Engineering", "es": "Ingeniero Técnico Industrial" },
+          "lugar": "Universidad Politécnica de Cartagena"
+        }
+      ]
+    }
+  ]
+}

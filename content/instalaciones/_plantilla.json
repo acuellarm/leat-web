@@ -1,10 +1,10 @@
 {
-  "nombre": "",
-  "tipo": "",
-  "resumen": "",
-  "descripcion": "",
+  "nombre": { "en": "", "es": "" },
+  "tipo": { "en": "", "es": "" },
+  "resumen": { "en": "", "es": "" },
+  "descripcion": { "en": "", "es": "" },
   "imagen": "",
-  "especificaciones": [{ "nombre": "", "valor": "" }],
-  "ubicacion": "",
+  "especificaciones": [{ "nombre": { "en": "", "es": "" }, "valor": "" }],
+  "ubicacion": { "en": "", "es": "" },
   "orden": 1
 }

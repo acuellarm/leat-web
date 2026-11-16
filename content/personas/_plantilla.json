@@ -1,21 +1,46 @@
 {
   "nombre": "",
   "nombreCita": "",
-  "cargo": "",
+  "cargo": { "en": "", "es": "" },
   "categoria": "profesorado",
-  "orden": 10,
+  "directoresTesis": [],
   "foto": "",
   "email": "",
   "telefono": "",
   "despacho": "",
+  "web": "",
+  "resumen": { "en": "", "es": "" },
   "lineas": [],
-  "intereses": [],
-  "orcid": "",
+  "intereses": [{ "en": "", "es": "" }],
   "scholar": "",
-  "researchgate": "",
+  "orcid": "",
+  "webofscience": "",
   "scopus": "",
+  "researchgate": "",
   "linkedin": "",
   "github": "",
-  "web": "",
-  "bio": ""
+  "institucional": "",
+  "metricas": [
+    { "nombre": { "en": "Citations", "es": "Citas" }, "valor": "" },
+    { "nombre": { "en": "h-index", "es": "Índice h" }, "valor": "" }
+  ],
+  "metricasNota": { "en": "", "es": "" },
+  "bio": { "en": "", "es": "" },
+  "publicacionesSeleccionadas": [
+    "",
+    { "tipo": "articulo", "titulo": "", "autores": [], "anio": 2026, "medio": "", "volumen": "", "numero": "", "paginas": "", "doi": "", "pdf": "" }
+  ],
+  "proyectosExternos": [
+    { "titulo": "", "descripcion": "", "financiador": { "en": "", "es": "" }, "periodo": "", "referencia": "", "web": "" }
+  ],
+  "trayectoria": [
+    {
+      "seccion": { "en": "Experience", "es": "Experiencia" },
+      "items": [{ "periodo": "", "titulo": { "en": "", "es": "" }, "lugar": { "en": "", "es": "" }, "detalle": { "en": "", "es": "" } }]
+    },
+    {
+      "seccion": { "en": "Education", "es": "Formación" },
+      "items": [{ "periodo": "", "titulo": { "en": "", "es": "" }, "lugar": "", "detalle": "" }]
+    }
+  ]
 }

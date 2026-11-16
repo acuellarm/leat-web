@@ -1,9 +1,9 @@
 {
   "titulo": "",
   "acronimo": "",
-  "resumen": "",
-  "descripcion": "",
-  "objetivos": [],
+  "resumen": { "en": "", "es": "" },
+  "descripcion": { "en": "", "es": "" },
+  "objetivos": [{ "en": "", "es": "" }],
   "estado": "",
   "inicio": "2025-01-01",
   "fin": "2027-12-31",
@@ -19,7 +19,7 @@
   "imagen": "",
   "galeria": [],
   "logoFinanciador": "",
-  "agradecimiento": "",
+  "agradecimiento": { "en": "", "es": "" },
   "web": "",
   "destacado": false
 }

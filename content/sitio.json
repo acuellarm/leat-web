@@ -1,16 +1,37 @@
 {
   "nombreCorto": "LEAT",
-  "nombreCompleto": "[Nombre completo del grupo de investigación]",
-  "lema": "[Frase corta que resuma la misión del grupo. Una o dos líneas.]",
-  "descripcion": "[Párrafo de presentación del grupo: qué investigáis, con qué enfoque y para qué. Este texto aparece en grande en la portada, así que mejor que sea breve (2-3 frases).]",
+  "nombreCompleto": {
+    "en": "Laboratorio de Experimentación Aero Termodinámica",
+    "es": "Laboratorio de Experimentación Aero Termodinámica"
+  },
+  "lema": {
+    "en": "[Short sentence summarising the group's mission. One or two lines.]",
+    "es": "[Frase corta que resuma la misión del grupo. Una o dos líneas.]"
+  },
+  "descripcion": {
+    "en": "[Introductory paragraph: what you research, with which approach and why. It appears in large type on the home page, so keep it short (2-3 sentences).]",
+    "es": "[Párrafo de presentación del grupo: qué investigáis, con qué enfoque y para qué. Este texto aparece en grande en la portada, así que mejor que sea breve (2-3 frases).]"
+  },
   "universidad": "Universidad Rey Juan Carlos",
   "universidadCorta": "URJC",
-  "departamento": "[Departamento]",
-  "escuela": "[Escuela / Facultad]",
-  "direccion": ["[Dirección, línea 1]", "[CP Ciudad, Provincia]"],
+  "pie": {
+    "titulo": "GISAT-ASTRG",
+    "subtitulo": {
+      "en": "Aerospace Systems and Transport Research Group",
+      "es": "Grupo de Investigación en Sistemas Aeroespaciales y Transporte"
+    }
+  },
+  "direccion": [
+    { "en": "Fuenlabrada School of Engineering (EIF)", "es": "Escuela de Ingeniería de Fuenlabrada (EIF)" },
+    "Universidad Rey Juan Carlos",
+    { "en": "Camino del Molino 5, 28942 Fuenlabrada, Madrid, Spain", "es": "Camino del Molino 5, 28942 Fuenlabrada, Madrid, España" }
+  ],
   "email": "leat@urjc.es",
   "telefono": "",
-  "mapaEmbed": "",
+  "mapaEmbed": {
+    "en": "https://maps.google.com/maps?q=40.2861542,-3.8219661&t=m&z=17&hl=en&output=embed",
+    "es": "https://maps.google.com/maps?q=40.2861542,-3.8219661&t=m&z=17&hl=es&output=embed"
+  },
   "redes": {
     "linkedin": "",
     "x": "",
@@ -18,57 +39,60 @@
     "github": ""
   },
   "navegacion": [
-    { "pagina": "investigacion", "titulo": "Investigación" },
-    { "pagina": "proyectos", "titulo": "Proyectos" },
-    { "pagina": "equipo", "titulo": "Equipo" },
-    { "pagina": "publicaciones", "titulo": "Publicaciones" },
-    { "pagina": "instalaciones", "titulo": "Instalaciones" },
-    { "pagina": "noticias", "titulo": "Noticias" },
-    { "pagina": "unete", "titulo": "Únete" },
-    { "pagina": "contacto", "titulo": "Contacto" }
+    { "pagina": "investigacion", "titulo": { "en": "Research", "es": "Investigación" } },
+    { "pagina": "proyectos", "titulo": { "en": "Projects", "es": "Proyectos" } },
+    { "pagina": "equipo", "titulo": { "en": "Team", "es": "Equipo" } },
+    { "pagina": "publicaciones", "titulo": { "en": "Publications", "es": "Publicaciones" } },
+    { "pagina": "instalaciones", "titulo": { "en": "Facilities", "es": "Instalaciones" } },
+    { "pagina": "noticias", "titulo": { "en": "News", "es": "Noticias" } },
+    { "pagina": "unete", "titulo": { "en": "Join us", "es": "Únete" } },
+    { "pagina": "contacto", "titulo": { "en": "Contact", "es": "Contacto" } }
   ],
   "paginas": {
     "investigacion": {
-      "antetitulo": "Investigación",
-      "titulo": "Líneas de investigación",
-      "intro": "[Texto introductorio de la sección de investigación.]"
+      "antetitulo": { "en": "Research", "es": "Investigación" },
+      "titulo": { "en": "Research lines", "es": "Líneas de investigación" },
+      "intro": { "en": "[Introductory text for the research section.]", "es": "[Texto introductorio de la sección de investigación.]" }
     },
     "proyectos": {
-      "antetitulo": "Proyectos",
-      "titulo": "Proyectos de investigación",
-      "intro": "[Texto introductorio: proyectos competitivos, contratos con empresa, etc.]"
+      "antetitulo": { "en": "Projects", "es": "Proyectos" },
+      "titulo": { "en": "Research projects", "es": "Proyectos de investigación" },
+      "intro": { "en": "[Introductory text: competitive projects, industry contracts, etc.]", "es": "[Texto introductorio: proyectos competitivos, contratos con empresa, etc.]" }
     },
     "equipo": {
-      "antetitulo": "Personas",
-      "titulo": "Equipo",
-      "intro": "[Texto introductorio sobre el equipo.]"
+      "antetitulo": { "en": "People", "es": "Personas" },
+      "titulo": { "en": "Team", "es": "Equipo" },
+      "intro": { "en": "[Introductory text about the team.]", "es": "[Texto introductorio sobre el equipo.]" }
     },
     "publicaciones": {
-      "antetitulo": "Producción científica",
-      "titulo": "Publicaciones",
-      "intro": "[Texto introductorio. Puedes enlazar a perfiles colectivos, p. ej. Google Scholar.]"
+      "antetitulo": { "en": "Scientific output", "es": "Producción científica" },
+      "titulo": { "en": "Publications", "es": "Publicaciones" },
+      "intro": { "en": "[Introductory text. You can link to shared profiles, e.g. Google Scholar.]", "es": "[Texto introductorio. Puedes enlazar a perfiles colectivos, p. ej. Google Scholar.]" }
     },
     "instalaciones": {
-      "antetitulo": "Laboratorios",
-      "titulo": "Instalaciones y equipamiento",
-      "intro": "[Texto introductorio sobre los laboratorios y el equipamiento.]"
+      "antetitulo": { "en": "Laboratories", "es": "Laboratorios" },
+      "titulo": { "en": "Facilities and equipment", "es": "Instalaciones y equipamiento" },
+      "intro": { "en": "[Introductory text about the laboratories and equipment.]", "es": "[Texto introductorio sobre los laboratorios y el equipamiento.]" }
     },
     "noticias": {
-      "antetitulo": "Actualidad",
-      "titulo": "Noticias",
+      "antetitulo": { "en": "Latest", "es": "Actualidad" },
+      "titulo": { "en": "News", "es": "Noticias" },
       "intro": ""
     },
     "unete": {
-      "antetitulo": "Únete",
-      "titulo": "Trabaja con nosotros",
-      "intro": "[Texto sobre TFG, TFM, doctorado y contratos.]",
-      "llamada": "¿Quieres investigar con nosotros?",
-      "candidatura": "**¿No ves tu oferta?** Escríbenos a [leat@urjc.es](mailto:leat@urjc.es) con tu CV y una breve carta de motivación."
+      "antetitulo": { "en": "Join us", "es": "Únete" },
+      "titulo": { "en": "Work with us", "es": "Trabaja con nosotros" },
+      "intro": { "en": "[Text about BSc/MSc theses, PhD positions and contracts.]", "es": "[Texto sobre TFG, TFM, doctorado y contratos.]" },
+      "llamada": { "en": "Want to do research with us?", "es": "¿Quieres investigar con nosotros?" },
+      "candidatura": {
+        "en": "**Can't find a suitable position?** Write to [leat@urjc.es](mailto:leat@urjc.es) with your CV and a short motivation letter.",
+        "es": "**¿No ves tu oferta?** Escríbenos a [leat@urjc.es](mailto:leat@urjc.es) con tu CV y una breve carta de motivación."
+      }
     },
     "contacto": {
-      "antetitulo": "Contacto",
-      "titulo": "Hablemos",
-      "intro": "[Texto de contacto: colaboraciones, empresas, estudiantes…]",
+      "antetitulo": { "en": "Contact", "es": "Contacto" },
+      "titulo": { "en": "Let's talk", "es": "Hablemos" },
+      "intro": { "en": "[Contact text: collaborations, companies, students…]", "es": "[Texto de contacto: colaboraciones, empresas, estudiantes…]" },
       "comoLlegar": ""
     }
   }

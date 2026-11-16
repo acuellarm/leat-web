@@ -1,9 +1,15 @@
 {
-  "titulo": "[Línea de investigación 1]",
-  "resumen": "[Resumen de una o dos frases de la línea.]",
-  "descripcion": "[Descripción detallada de la línea. Admite **negrita**, *cursiva*, [enlaces](https://www.urjc.es) y listas.]\n\n- [Tema 1]\n- [Tema 2]\n- [Tema 3]",
+  "titulo": "Active Fluid Gurney Flap (AFGF)",
+  "resumen": { "en": "[One or two sentence summary of the line.]", "es": "[Resumen de una o dos frases de la línea.]" },
+  "descripcion": {
+    "en": "[Detailed description of the line. Supports **bold**, *italics*, [links](https://www.urjc.es) and lists.]\n\n- [Topic 1]\n- [Topic 2]\n- [Topic 3]",
+    "es": "[Descripción detallada de la línea. Admite **negrita**, *cursiva*, [enlaces](https://www.urjc.es) y listas.]\n\n- [Tema 1]\n- [Tema 2]\n- [Tema 3]"
+  },
   "icono": "plane",
   "imagen": "",
-  "palabrasClave": ["[palabra clave]", "[palabra clave]"],
+  "palabrasClave": [
+    { "en": "[keyword]", "es": "[palabra clave]" },
+    { "en": "[keyword]", "es": "[palabra clave]" }
+  ],
   "orden": 1
 }

@@ -1,0 +1,15 @@
+{
+  "tipo": "congreso",
+  "titulo": "Analysis of an active flow control device on the NREL S809 wind turbine airfoil",
+  "autores": ["N. Medina", "A. Villa", "A. Carbó", "A. Cuéllar", "M. Lucas", "J. Saavedra"],
+  "anio": 2026,
+  "medio": "Journal of Physics: Conference Series",
+  "volumen": "3224",
+  "numero": "4",
+  "paginas": "042002",
+  "doi": "10.1088/1742-6596/3224/4/042002",
+  "pdf": "https://iopscience.iop.org/article/10.1088/1742-6596/3224/4/042002/pdf",
+  "scholar": "https://scholar.google.com/citations?view_op=view_citation&user=OBSxk08AAAAJ&citation_for_view=OBSxk08AAAAJ:2osOgNQ5qMEC",
+  "personas": ["nicolas-medina-tomas", "agustin-villa-ortiz", "andreu-carbo-molina", "antonio-cuellar-martin", "mario-lucas-jerez", "jorge-saavedra-garcia"],
+  "proyectos": []
+}

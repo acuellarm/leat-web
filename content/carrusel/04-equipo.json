@@ -1,0 +1,7 @@
+{
+  "imagen": "",
+  "titulo": { "en": "[Team photo]", "es": "[Foto del equipo]" },
+  "texto": { "en": "[Short caption.]", "es": "[Pie breve.]" },
+  "credito": "[Credit]",
+  "orden": 4
+}

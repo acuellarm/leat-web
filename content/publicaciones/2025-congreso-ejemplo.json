@@ -1,9 +1,0 @@
-{
-  "tipo": "congreso",
-  "titulo": "[Título de la comunicación de ejemplo]",
-  "autores": ["N. Apellido2", "N. Apellido"],
-  "anio": 2025,
-  "medio": "[Nombre del congreso, Ciudad]",
-  "personas": ["investigador-ejemplo", "doctorando-ejemplo"],
-  "proyectos": ["proyecto-ejemplo"]
-}

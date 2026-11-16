@@ -1,7 +1,10 @@
 {
-  "titulo": "[Título de la oferta]",
-  "tipo": "[TFG / TFM / Doctorado / Contrato]",
-  "descripcion": "[Descripción del trabajo, requisitos y qué se ofrece.]\n\n- [Requisito 1]\n- [Requisito 2]",
+  "titulo": { "en": "[Position title]", "es": "[Título de la oferta]" },
+  "tipo": { "en": "[BSc thesis / MSc thesis / PhD / Contract]", "es": "[TFG / TFM / Doctorado / Contrato]" },
+  "descripcion": {
+    "en": "[Description of the work, requirements and what is offered.]\n\n- [Requirement 1]\n- [Requirement 2]",
+    "es": "[Descripción del trabajo, requisitos y qué se ofrece.]\n\n- [Requisito 1]\n- [Requisito 2]"
+  },
   "publicada": "2026-10-01",
   "abierta": true
 }

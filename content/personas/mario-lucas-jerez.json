@@ -1,0 +1,19 @@
+{
+  "nombre": "Mario Lucas Jerez",
+  "nombreCita": "M. Lucas",
+  "nombresCita": ["M. Lucas Jerez"],
+  "cargo": { "en": "PhD Researcher", "es": "Investigador predoctoral" },
+  "categoria": "doctorandos",
+  "directoresTesis": ["jorge-saavedra-garcia"],
+  "foto": "",
+  "email": "",
+  "resumen": { "en": "", "es": "" },
+  "lineas": [],
+  "intereses": [],
+  "scholar": "https://scholar.google.com/citations?user=Ky-_B8YAAAAJ",
+  "publicacionesSeleccionadas": [
+    "2026-lucas-gurney-flaps-jfe", "2026-lucas-gurney-flaps-wind-energy", "2026-saavedra-adaptive-flow-control-scitech",
+    "2026-medina-active-flow-control-s809", "2025-lucas-gurney-flaps-turbo-expo"
+  ],
+  "bio": { "en": "", "es": "" }
+}

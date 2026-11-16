@@ -1,9 +1,9 @@
 {
-  "titulo": "",
-  "resumen": "",
-  "descripcion": "",
+  "titulo": { "en": "", "es": "" },
+  "resumen": { "en": "", "es": "" },
+  "descripcion": { "en": "", "es": "" },
   "icono": "plane",
   "imagen": "",
-  "palabrasClave": [],
+  "palabrasClave": [{ "en": "", "es": "" }],
   "orden": 1
 }

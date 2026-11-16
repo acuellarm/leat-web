@@ -1,14 +1,14 @@
 {
-  "nombre": "[Nombre de la instalación]",
-  "tipo": "[Laboratorio / Equipo / Software]",
-  "resumen": "[Resumen de la instalación.]",
-  "descripcion": "[Descripción de capacidades y usos.]",
+  "nombre": { "en": "[Facility name]", "es": "[Nombre de la instalación]" },
+  "tipo": { "en": "[Laboratory / Equipment / Software]", "es": "[Laboratorio / Equipo / Software]" },
+  "resumen": { "en": "[Facility summary.]", "es": "[Resumen de la instalación.]" },
+  "descripcion": { "en": "[Description of capabilities and uses.]", "es": "[Descripción de capacidades y usos.]" },
   "imagen": "",
   "especificaciones": [
-    { "nombre": "[Parámetro]", "valor": "[valor]" },
-    { "nombre": "[Parámetro]", "valor": "[valor]" },
-    { "nombre": "[Parámetro]", "valor": "[valor]" }
+    { "nombre": { "en": "[Parameter]", "es": "[Parámetro]" }, "valor": "[value]" },
+    { "nombre": { "en": "[Parameter]", "es": "[Parámetro]" }, "valor": "[value]" },
+    { "nombre": { "en": "[Parameter]", "es": "[Parámetro]" }, "valor": "[value]" }
   ],
-  "ubicacion": "[Campus, edificio]",
+  "ubicacion": { "en": "[Campus, building]", "es": "[Campus, edificio]" },
   "orden": 1
 }

@@ -1,7 +1,7 @@
 {
-  "titulo": "[Línea de investigación 3]",
-  "resumen": "[Resumen de una o dos frases de la línea.]",
-  "descripcion": "[Descripción detallada de la línea.]",
-  "icono": "satellite",
+  "titulo": { "en": "CFD simulations", "es": "Simulaciones CFD" },
+  "resumen": { "en": "[One or two sentence summary of the line.]", "es": "[Resumen de una o dos frases de la línea.]" },
+  "descripcion": { "en": "[Detailed description of the line.]", "es": "[Descripción detallada de la línea.]" },
+  "icono": "cpu",
   "orden": 3
 }

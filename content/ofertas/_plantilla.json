@@ -1,7 +1,7 @@
 {
-  "titulo": "",
-  "tipo": "TFG",
-  "descripcion": "",
+  "titulo": { "en": "", "es": "" },
+  "tipo": { "en": "BSc thesis", "es": "TFG" },
+  "descripcion": { "en": "", "es": "" },
   "publicada": "2026-01-01",
   "plazo": "",
   "abierta": true,

@@ -1,0 +1,95 @@
+{
+  "nombre": "Nicolás Medina Tomás",
+  "nombreCita": "N. Medina",
+  "cargo": { "en": "Assistant Professor", "es": "Profesor Ayudante Doctor" },
+  "categoria": "profesorado",
+  "foto": "",
+  "email": "nicolas.medina@urjc.es",
+  "resumen": {
+    "en": "Nicolás works on *propulsion systems* and turbomachinery. His research combines CFD and experiments to model the flow capacity and efficiency of radial turbines and to study heat transfer in high-pressure turbines.",
+    "es": "Nicolás trabaja en *sistemas propulsivos* y turbomáquinas. Su investigación combina CFD y ensayos para modelar la capacidad de flujo y el rendimiento de turbinas radiales y estudiar la transferencia de calor en turbinas de alta presión."
+  },
+  "lineas": [],
+  "intereses": [
+    { "en": "Propulsion systems", "es": "Sistemas propulsivos" },
+    { "en": "Turbomachinery", "es": "Turbomáquinas" },
+    { "en": "Radial turbines and turbocharging", "es": "Turbinas radiales y turbosobrealimentación" },
+    "CFD",
+    { "en": "Heat transfer in turbines", "es": "Transferencia de calor en turbinas" },
+    { "en": "Laser Doppler anemometry", "es": "Anemometría láser Doppler" }
+  ],
+  "scholar": "https://scholar.google.com/citations?user=E0ZS3KAAAAAJ",
+  "orcid": "0000-0003-2290-701X",
+  "scopus": "https://www.scopus.com/authid/detail.uri?authorId=57222180094",
+  "institucional": "https://servicios.urjc.es/pdi/ver/nicolas.medina",
+  "bio": {
+    "en": "Nicolás Medina is an Assistant Professor (*Profesor Ayudante Doctor*) in **Aerospace Engineering** at Universidad Rey Juan Carlos and a member of the **Aerospace Systems and Transport Research Group (GISAT-ASTRG)**.\n\nHis research focuses on propulsion systems and turbomachinery. He received his PhD from the CMT-Motores Térmicos institute at Universitat Politècnica de València, *Cum Laude* with International Mention. His [thesis](https://doi.org/10.4995/thesis/10251/185820) combined CFD and experiments to model the flow capacity and efficiency of twin-entry radial turbines. At URJC he works with the group on heat transfer in high-pressure turbines and on active flow control.",
+    "es": "Nicolás Medina es Profesor Ayudante Doctor en el área de **Ingeniería Aeroespacial** de la Universidad Rey Juan Carlos y miembro del **Grupo de Investigación en Sistemas Aeroespaciales y Transporte (GISAT-ASTRG)**.\n\nSu investigación se centra en los sistemas propulsivos y las turbomáquinas. Se doctoró en el instituto CMT-Motores Térmicos de la Universitat Politècnica de València, con Sobresaliente *Cum Laude* y Mención Internacional. Su [tesis](https://doi.org/10.4995/thesis/10251/185820) combinó CFD y ensayos para modelar la capacidad de flujo y el rendimiento de turbinas radiales de doble entrada. En la URJC trabaja con el grupo en la transferencia de calor en turbinas de alta presión y en control activo de flujo."
+  },
+  "publicacionesSeleccionadas": [
+    "2026-medina-dynamic-heat-flux-hpt", "2026-medina-active-flow-control-s809",
+    {
+      "tipo": "articulo",
+      "titulo": "Twin-entry turbine losses: An analysis using CFD data",
+      "autores": ["J. Galindo", "J. R. Serrano", "L. M. García-Cuevas", "N. Medina"],
+      "anio": 2022,
+      "medio": "International Journal of Engine Research",
+      "volumen": "23",
+      "numero": "7",
+      "paginas": "1180–1200",
+      "doi": "10.1177/14680874211007647"
+    },
+    {
+      "tipo": "articulo",
+      "titulo": "Using a CFD analysis of the flow capacity in a twin-entry turbine to develop a simplified physics-based model",
+      "autores": ["J. Galindo", "J. R. Serrano", "L. M. García-Cuevas", "N. Medina"],
+      "anio": 2021,
+      "medio": "Aerospace Science and Technology",
+      "volumen": "112",
+      "paginas": "106623",
+      "doi": "10.1016/j.ast.2021.106623"
+    }
+  ],
+  "proyectosExternos": [
+    {
+      "titulo": "Optimización Asistida por IA para la Planificación y Gestión del Transporte Intermodal Social y Ambientalmente Responsable",
+      "financiador": "Universidad Rey Juan Carlos",
+      "periodo": "2026",
+      "referencia": "2025/SOLCON-160773"
+    }
+  ],
+  "trayectoria": [
+    {
+      "seccion": { "en": "Education", "es": "Formación" },
+      "items": [
+        {
+          "titulo": { "en": "PhD in Propulsion Systems for Transport", "es": "Doctor en Sistemas Propulsivos en Medios de Transporte" },
+          "lugar": { "en": "Universitat Politècnica de València · CMT-Motores Térmicos", "es": "Universitat Politècnica de València · CMT-Motores Térmicos" },
+          "detalle": { "en": "Cum Laude · International Mention", "es": "Sobresaliente Cum Laude · Mención Internacional" }
+        },
+        {
+          "titulo": { "en": "MSc in Reciprocating Internal Combustion Engines", "es": "Máster en Motores de Combustión Interna Alternativos" }
+        },
+        {
+          "titulo": { "en": "MSc in Aeronautical Engineering", "es": "Máster en Ingeniería Aeronáutica" }
+        },
+        {
+          "titulo": { "en": "BSc in Aerospace Engineering", "es": "Grado en Ingeniería Aeroespacial" }
+        }
+      ]
+    },
+    {
+      "seccion": { "en": "International stays", "es": "Estancias internacionales" },
+      "items": [
+        {
+          "titulo": "Politecnico di Milano",
+          "lugar": { "en": "Milan, Italy · PhD research stay (3 months)", "es": "Milán, Italia · Estancia predoctoral (3 meses)" }
+        },
+        {
+          "titulo": "Sapienza Università di Roma",
+          "lugar": { "en": "Rome, Italy · Erasmus+ programme", "es": "Roma, Italia · Programa Erasmus+" }
+        }
+      ]
+    }
+  ]
+}

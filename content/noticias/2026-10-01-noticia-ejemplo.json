@@ -1,7 +1,10 @@
 {
-  "titulo": "[Titular de la noticia de ejemplo]",
+  "titulo": { "en": "[Example news headline]", "es": "[Titular de la noticia de ejemplo]" },
   "fecha": "2026-10-01",
-  "resumen": "[Entradilla de una o dos frases.]",
-  "cuerpo": "[Primer párrafo de la noticia.]\n\n[Segundo párrafo.]\n\n> [Cita destacada opcional.]",
-  "etiquetas": ["[Etiqueta]"]
+  "resumen": { "en": "[One or two sentence lead.]", "es": "[Entradilla de una o dos frases.]" },
+  "cuerpo": {
+    "en": "[First paragraph of the news item.]\n\n[Second paragraph.]\n\n> [Optional highlighted quote.]",
+    "es": "[Primer párrafo de la noticia.]\n\n[Segundo párrafo.]\n\n> [Cita destacada opcional.]"
+  },
+  "etiquetas": [{ "en": "[Tag]", "es": "[Etiqueta]" }]
 }

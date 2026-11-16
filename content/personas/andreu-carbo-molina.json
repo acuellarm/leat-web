@@ -1,0 +1,121 @@
+{
+  "nombre": "Andreu Carbó Molina",
+  "nombreCita": "A. Carbó",
+  "nombresCita": ["A. Carbó Molina"],
+  "cargo": { "en": "Associate Professor", "es": "Profesor Permanente Laboral" },
+  "categoria": "profesorado",
+  "foto": "",
+  "email": "andreu.carbo@urjc.es",
+  "resumen": {
+    "en": "Andreu works on *experimental aerodynamics* and wind energy. His research has focused on wind-tunnel testing of small vertical-axis wind turbines and on how turbulence affects their performance.",
+    "es": "Andreu trabaja en *aerodinámica experimental* y energía eólica. Su investigación se ha centrado en ensayos en túnel de viento de pequeñas turbinas eólicas de eje vertical y en el efecto de la turbulencia en su rendimiento."
+  },
+  "lineas": [],
+  "intereses": [
+    { "en": "Experimental aerodynamics", "es": "Aerodinámica experimental" },
+    { "en": "Wind-tunnel testing", "es": "Ensayos en túnel de viento" },
+    { "en": "Wind energy", "es": "Energía eólica" },
+    { "en": "Vertical-axis wind turbines", "es": "Turbinas eólicas de eje vertical" },
+    { "en": "Turbulence generation in wind tunnels", "es": "Generación de turbulencia en túnel de viento" },
+    { "en": "Unmanned aerial vehicles", "es": "Vehículos aéreos no tripulados" }
+  ],
+  "scholar": "https://scholar.google.com/citations?user=oGRejl8AAAAJ",
+  "orcid": "0000-0002-5329-0940",
+  "institucional": "https://servicios.urjc.es/pdi/ver/andreu.carbo",
+  "bio": {
+    "en": "Andreu Carbó is an Associate Professor (*Profesor Permanente Laboral*) in **Aerospace Engineering** at Universidad Rey Juan Carlos, where he has taught since 2020.\n\nHis research focuses on experimental aerodynamics and wind energy. He did his PhD at the University of Florence with a Marie Skłodowska-Curie fellowship, in collaboration with Vrije Universiteit Brussel and the von Karman Institute. In it he tested small vertical-axis wind turbines for urban areas in the wind tunnel and studied how turbulence affects their performance. At URJC he works with the group on wind-tunnel testing and active flow control.",
+    "es": "Andreu Carbó es Profesor Permanente Laboral en el área de **Ingeniería Aeroespacial** de la Universidad Rey Juan Carlos, donde imparte docencia desde 2020.\n\nSu investigación se centra en la aerodinámica experimental y la energía eólica. Se doctoró en la Universidad de Florencia con una beca Marie Skłodowska-Curie, en colaboración con la Vrije Universiteit Brussel y el Instituto von Karman. En su tesis ensayó en túnel de viento pequeñas turbinas eólicas de eje vertical para entornos urbanos y estudió cómo afecta la turbulencia a su rendimiento. En la URJC trabaja con el grupo en ensayos en túnel de viento y control activo de flujo."
+  },
+  "publicacionesSeleccionadas": [
+    "2026-medina-active-flow-control-s809",
+    {
+      "tipo": "articulo",
+      "titulo": "Understanding the Aerodynamic Behavior and Energy Conversion Capability of Small Darrieus Vertical Axis Wind Turbines in Turbulent Flows",
+      "autores": ["F. Balduzzi", "M. Zini", "A. Carbó Molina", "G. Bartoli", "T. De Troyer", "M. C. Runacres", "G. Ferrara", "A. Bianchini"],
+      "anio": 2020,
+      "medio": "Energies",
+      "volumen": "13",
+      "numero": "11",
+      "paginas": "2936",
+      "doi": "10.3390/en13112936"
+    },
+    {
+      "tipo": "articulo",
+      "titulo": "Effect of turbulence on the performance of VAWTs: An experimental study in two different wind tunnels",
+      "autores": ["A. Carbó Molina", "T. De Troyer", "T. Massai", "A. Vergaerde", "M. C. Runacres", "G. Bartoli"],
+      "anio": 2019,
+      "medio": "Journal of Wind Engineering and Industrial Aerodynamics",
+      "volumen": "193",
+      "paginas": "103969",
+      "doi": "10.1016/j.jweia.2019.103969"
+    },
+    {
+      "tipo": "articulo",
+      "titulo": "Experimental and numerical analysis for potential heat reuse in liquid cooled data centres",
+      "autores": ["A. Carbó", "E. Oró", "J. Salom", "M. Canuto", "M. Macías", "J. Guitart"],
+      "anio": 2016,
+      "medio": "Energy Conversion and Management",
+      "volumen": "112",
+      "paginas": "135–145",
+      "doi": "10.1016/j.enconman.2016.01.003"
+    }
+  ],
+  "proyectosExternos": [
+    {
+      "titulo": "Técnicas analíticas para la transición hacia una planificación, gestión y control sostenibles de la movilidad en transporte aéreo",
+      "financiador": "Agencia Estatal de Investigación",
+      "periodo": "2021–2026",
+      "referencia": "PID2020-112967GB-C33"
+    },
+    {
+      "titulo": "Técnicas de Inteligencia artificial aplicadas a caracterización, guiado y control de vehículos aeroespaciales",
+      "financiador": "Universidad Rey Juan Carlos",
+      "periodo": "2023"
+    },
+    {
+      "titulo": "AEOLUS4FUTURE",
+      "descripcion": { "en": "Marie Skłodowska-Curie Innovative Training Network. PhD fellowship", "es": "Red de formación Marie Skłodowska-Curie. Beca de doctorado" },
+      "financiador": { "en": "European Commission", "es": "Comisión Europea" },
+      "periodo": "2016–2019"
+    }
+  ],
+  "trayectoria": [
+    {
+      "seccion": { "en": "Experience", "es": "Experiencia" },
+      "items": [
+        {
+          "periodo": { "en": "2020–Present", "es": "2020–actualidad" },
+          "titulo": { "en": "Faculty member, Aerospace Engineering", "es": "Profesor del área de Ingeniería Aeroespacial" },
+          "lugar": { "en": "Universidad Rey Juan Carlos · Fuenlabrada School of Engineering (EIF)", "es": "Universidad Rey Juan Carlos · Escuela de Ingeniería de Fuenlabrada (EIF)" },
+          "detalle": { "en": "Currently Associate Professor (Profesor Permanente Laboral)", "es": "Actualmente Profesor Permanente Laboral" }
+        },
+        {
+          "periodo": "2015",
+          "titulo": { "en": "Project engineer", "es": "Ingeniero de proyectos" },
+          "lugar": { "en": "Catalonia Institute for Energy Research (IREC)", "es": "Instituto de Investigación en Energía de Cataluña (IREC)" }
+        }
+      ]
+    },
+    {
+      "seccion": { "en": "Education", "es": "Formación" },
+      "items": [
+        {
+          "periodo": "2016–2019",
+          "titulo": { "en": "PhD", "es": "Doctorado" },
+          "lugar": { "en": "University of Florence, Italy", "es": "Universidad de Florencia, Italia" },
+          "detalle": { "en": "With Vrije Universiteit Brussel and the von Karman Institute", "es": "Con la Vrije Universiteit Brussel y el Instituto von Karman" }
+        },
+        {
+          "periodo": "2013–2014",
+          "titulo": "Research Master in Fluid Dynamics",
+          "lugar": { "en": "von Karman Institute for Fluid Dynamics, Belgium", "es": "Instituto von Karman de Dinámica de Fluidos, Bélgica" }
+        },
+        {
+          "periodo": "2013",
+          "titulo": { "en": "Aeronautical Engineering", "es": "Ingeniero Aeronáutico" },
+          "lugar": { "en": "Universitat Politècnica de Catalunya", "es": "Universidad Politécnica de Cataluña" }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "imagen": "",
+  "video": "",
+  "alt": { "en": "", "es": "" },
+  "titulo": { "en": "", "es": "" },
+  "texto": { "en": "", "es": "" },
+  "credito": "",
+  "enlace": "",
+  "posicion": "center",
+  "duracion": 7,
+  "orden": 1
+}

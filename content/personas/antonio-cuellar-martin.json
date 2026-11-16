@@ -1,0 +1,182 @@
+{
+  "nombre": "Antonio Cuéllar Martín",
+  "nombreCita": "A. Cuéllar",
+  "cargo": { "en": "Assistant Professor", "es": "Profesor Ayudante Doctor" },
+  "categoria": "profesorado",
+  "foto": "media/personas/antonio-cuellar-martin.jpg",
+  "email": "antonio.cuellar@urjc.es",
+  "telefono": "",
+  "despacho": "",
+  "web": {
+    "en": "https://acuellar97.github.io/web-personal/",
+    "es": "https://acuellar97.github.io/web-personal/?lang=es"
+  },
+  "resumen": {
+    "en": "Antonio works between *experimental aerodynamics* and machine learning. He runs wind-tunnel experiments with techniques such as PIV and infrared thermography, processes the data they produce, and develops neural networks to study the dynamics of turbulent flows.",
+    "es": "Antonio trabaja entre la *aerodinámica experimental* y el *machine learning*. Realiza ensayos en túnel de viento con técnicas como PIV y termografía infrarroja, procesa los datos que generan y desarrolla redes neuronales para estudiar la dinámica de los flujos turbulentos."
+  },
+  "lineas": [],
+  "intereses": [
+    { "en": "Experimental aerodynamics", "es": "Aerodinámica experimental" },
+    { "en": "Wind-tunnel testing", "es": "Ensayos en túnel de viento" },
+    { "en": "Deep learning for fluid mechanics", "es": "Deep learning en mecánica de fluidos" },
+    { "en": "Wall-bounded turbulence", "es": "Turbulencia de pared" },
+    { "en": "Flow estimation from wall sensors", "es": "Estimación de flujo desde sensores de pared" },
+    { "en": "Generative models (GANs)", "es": "Redes generativas (GANs)" },
+    { "en": "Infrared thermography", "es": "Termografía infrarroja" },
+    "PIV",
+    { "en": "Active flow control", "es": "Control activo de flujo" }
+  ],
+  "scholar": "https://scholar.google.com/citations?user=OBSxk08AAAAJ",
+  "orcid": "0000-0002-1023-6995",
+  "webofscience": "https://www.webofscience.com/wos/author/record/NAX-4643-2025",
+  "researchgate": "https://www.researchgate.net/profile/Antonio_Cuellar_Martin",
+  "linkedin": "https://es.linkedin.com/in/acuellar311",
+  "institucional": "https://servicios.urjc.es/pdi/ver/antonio.cuellar",
+  "metricas": [
+    { "nombre": { "en": "Citations", "es": "Citas" }, "valor": "54" },
+    { "nombre": { "en": "h-index", "es": "Índice h" }, "valor": "3" },
+    { "nombre": { "en": "Publications", "es": "Publicaciones" }, "valor": "5" }
+  ],
+  "metricasNota": {
+    "en": "Source: Google Scholar, November 2026.",
+    "es": "Fuente: Google Scholar, noviembre de 2026."
+  },
+  "bio": {
+    "en": "Antonio Cuéllar is an Assistant Professor in **Aerospace Engineering** at Universidad Rey Juan Carlos, based at the Fuenlabrada School of Engineering (EIF) in Madrid, Spain. Antonio is a member of the **Aerospace Systems and Transport Research Group (GISAT-ASTRG)** and works at the **Laboratorio de Experimentación Aero Termodinámica (LEAT)**.\n\nAntonio received a PhD in Aerospace Engineering from Universidad Carlos III de Madrid with the thesis [*AI-based sensing of turbulent wall-bounded flows*](https://e-archivo.uc3m.es/entities/publication/2098487e-636b-4524-bce8-40dd73a35807), awarded *Cum Laude* with International Mention. The thesis developed three-dimensional generative adversarial networks that reconstruct the velocity field of a turbulent flow from non-intrusive, wall-embedded sensors.",
+    "es": "Antonio Cuéllar es Profesor Ayudante Doctor en el área de **Ingeniería Aeroespacial** de la Universidad Rey Juan Carlos, en la Escuela de Ingeniería de Fuenlabrada (EIF). Forma parte del **Grupo de Investigación en Sistemas Aeroespaciales y Transporte (GISAT-ASTRG)** y trabaja en el **Laboratorio de Experimentación Aero Termodinámica (LEAT)**.\n\nSe doctoró en Ingeniería Aeroespacial por la Universidad Carlos III de Madrid con la tesis [*AI-based sensing of turbulent wall-bounded flows*](https://e-archivo.uc3m.es/entities/publication/2098487e-636b-4524-bce8-40dd73a35807), calificada con Sobresaliente *Cum Laude* y Mención Internacional. En ella desarrolló redes generativas adversarias tridimensionales capaces de reconstruir el campo de velocidad de un flujo turbulento a partir de sensores no intrusivos embebidos en la pared."
+  },
+  "publicacionesSeleccionadas": [
+    "2026-medina-active-flow-control-s809",
+    {
+      "tipo": "articulo",
+      "titulo": "Three-dimensional generative adversarial networks for turbulent flow estimation from wall measurements",
+      "autores": ["A. Cuéllar", "A. Güemes", "A. Ianiro", "O. Flores", "R. Vinuesa", "S. Discetti"],
+      "anio": 2024,
+      "medio": "Journal of Fluid Mechanics",
+      "volumen": "991",
+      "paginas": "A1",
+      "doi": "10.1017/jfm.2024.432",
+      "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/6BD96A003A1D53325D8AC04341DC1713/S0022112024004324a.pdf/three-dimensional-generative-adversarial-networks-for-turbulent-flow-estimation-from-wall-measurements.pdf"
+    },
+    {
+      "tipo": "articulo",
+      "titulo": "Some effects of limited wall-sensor availability on flow estimation with 3D-GANs",
+      "autores": ["A. Cuéllar", "A. Ianiro", "S. Discetti"],
+      "anio": 2024,
+      "medio": "Theoretical and Computational Fluid Dynamics",
+      "volumen": "38",
+      "numero": "5",
+      "paginas": "729–745",
+      "doi": "10.1007/s00162-024-00718-w"
+    },
+    {
+      "tipo": "articulo",
+      "titulo": "Measuring time-resolved heat transfer fluctuations on a heated-thin foil in a turbulent channel airflow",
+      "autores": ["A. Cuéllar", "E. Amico", "J. Serpieri", "G. Cafiero", "W. J. Baars", "S. Discetti", "A. Ianiro"],
+      "anio": 2025,
+      "medio": "Measurement Science and Technology",
+      "volumen": "36",
+      "numero": "4",
+      "paginas": "045303",
+      "doi": "10.1088/1361-6501/adbb84",
+      "pdf": "https://arxiv.org/pdf/2410.12778"
+    }
+  ],
+  "proyectosExternos": [
+    {
+      "titulo": "CFANAEH",
+      "descripcion": "Control de Flujo Activo, una Nueva Aproximación a los Elementos Hipersustentadores",
+      "financiador": "Comunidad de Madrid",
+      "periodo": "2024–2026",
+      "referencia": "LÍNEA A. CP2301"
+    },
+    {
+      "titulo": "NEXTFLOW",
+      "descripcion": "Next-generation flow diagnostics for control",
+      "financiador": "European Research Council · Starting Grant",
+      "periodo": "2021–2027",
+      "referencia": "ERC StG 949085",
+      "web": "https://cordis.europa.eu/project/id/949085"
+    },
+    {
+      "titulo": "EXCALIBUR",
+      "descripcion": "Extracción de estrategias de aprendizaje automático para el control de flujos turbulentos",
+      "financiador": { "en": "Spanish National Research Plan · Knowledge Generation", "es": "Plan Estatal · Generación de Conocimiento" },
+      "periodo": "2023–2027",
+      "referencia": "PID2022-138314NB-I00",
+      "web": "https://aero.uc3m.es/eap-lab/excalibur/"
+    },
+    {
+      "titulo": "ACCREDITATION",
+      "descripcion": "Control activo de flujos con inteligencia artificial para reducción de emisiones de medios de transporte",
+      "financiador": { "en": "Ecological and Digital Transition", "es": "Transición Ecológica y Digital" },
+      "periodo": "2022–2025",
+      "referencia": "TED2021-131453B-I00"
+    },
+    {
+      "titulo": "PEGASO",
+      "descripcion": "Simulation of mid-scale aerotool (MID-SCALE INNOVATIVE TOOLING ARCHITECTURE. STUDIES)",
+      "financiador": { "en": "UC3M – Airbus collaboration", "es": "Colaboración UC3M – Airbus" },
+      "periodo": "2021–2022",
+      "referencia": "UC3M-AIRBUS"
+    }
+  ],
+  "trayectoria": [
+    {
+      "seccion": { "en": "Experience", "es": "Experiencia" },
+      "items": [
+        {
+          "periodo": { "en": "2025–Present", "es": "2025–actualidad" },
+          "titulo": { "en": "Assistant Professor", "es": "Profesor Ayudante Doctor" },
+          "lugar": { "en": "Universidad Rey Juan Carlos · Fuenlabrada School of Engineering (EIF)", "es": "Universidad Rey Juan Carlos · Escuela de Ingeniería de Fuenlabrada (EIF)" },
+          "detalle": { "en": "Aerospace Engineering · GISAT-ASTRG research group", "es": "Área de Ingeniería Aeroespacial · Grupo GISAT-ASTRG" }
+        },
+        {
+          "periodo": "2021–2024",
+          "titulo": { "en": "FPU Predoctoral Researcher", "es": "Investigador predoctoral FPU" },
+          "lugar": { "en": "Universidad Carlos III de Madrid · Department of Aerospace Engineering", "es": "Universidad Carlos III de Madrid · Departamento de Ingeniería Aeroespacial" },
+          "detalle": { "en": "Machine learning for wall-bounded turbulence and IR/PIV experiments", "es": "Machine learning para turbulencia de pared y medidas experimentales IR/PIV" }
+        }
+      ]
+    },
+    {
+      "seccion": { "en": "Education", "es": "Formación" },
+      "items": [
+        {
+          "periodo": "2024",
+          "titulo": { "en": "PhD in Aerospace Engineering", "es": "Doctor en Ingeniería Aeroespacial" },
+          "lugar": "Universidad Carlos III de Madrid",
+          "detalle": { "en": "Cum Laude · International Mention", "es": "Sobresaliente Cum Laude · Mención Internacional" }
+        },
+        {
+          "periodo": "2021",
+          "titulo": { "en": "MSc in Aeronautical Engineering", "es": "Máster en Ingeniería Aeronáutica" },
+          "lugar": "Universidad Carlos III de Madrid"
+        },
+        {
+          "periodo": "2019",
+          "titulo": { "en": "BSc in Aerospace Engineering", "es": "Grado en Ingeniería Aeroespacial" },
+          "lugar": "Universidad Carlos III de Madrid"
+        }
+      ]
+    },
+    {
+      "seccion": { "en": "International stays", "es": "Estancias internacionales" },
+      "items": [
+        {
+          "titulo": "Politecnico di Torino",
+          "lugar": { "en": "Turin, Italy · Department of Mechanical and Aerospace Engineering (DIMEAS)", "es": "Turín, Italia · Departamento de Ingeniería Mecánica y Aeroespacial (DIMEAS)" }
+        },
+        {
+          "titulo": "Università degli Studi di Napoli Federico II",
+          "lugar": { "en": "Naples, Italy · Erasmus+ programme", "es": "Nápoles, Italia · Programa Erasmus+" }
+        },
+        {
+          "titulo": "Queensland University of Technology",
+          "lugar": { "en": "Brisbane, Australia · Study period", "es": "Brisbane, Australia · Periodo de estudios" }
+        }
+      ]
+    }
+  ]
+}

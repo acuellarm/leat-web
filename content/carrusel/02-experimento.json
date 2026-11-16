@@ -1,0 +1,7 @@
+{
+  "imagen": "",
+  "titulo": { "en": "[Experiment or measurement]", "es": "[Experimento o medida]" },
+  "texto": { "en": "[Short caption: technique, set-up or project.]", "es": "[Pie breve: técnica, montaje o proyecto.]" },
+  "credito": "[Credit]",
+  "orden": 2
+}

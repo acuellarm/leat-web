@@ -1,3 +1,6 @@
 _site/
 .DS_Store
 Thumbs.db
+
+# Originales de identidad gráfica (los logos que usa la web están en assets/img/logos.svg)
+/Identidad Gráfica URJC/

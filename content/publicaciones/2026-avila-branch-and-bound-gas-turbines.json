@@ -1,0 +1,13 @@
+{
+  "tipo": "articulo",
+  "titulo": "A physics-informed branch-and-bound algorithm for multi-objective mixed-integer nonlinear optimization of gas turbine engines",
+  "autores": ["C. Ávila Catalán", "J. Saavedra", "L. Cadarso"],
+  "anio": 2026,
+  "medio": "Applied Thermal Engineering",
+  "volumen": "309",
+  "paginas": "133792",
+  "doi": "10.1016/j.applthermaleng.2026.133792",
+  "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=5BUbYfUAAAAJ&citation_for_view=5BUbYfUAAAAJ:O3NaXMp0MMsC",
+  "personas": ["carlos-avila-catalan", "jorge-saavedra-garcia"],
+  "proyectos": []
+}

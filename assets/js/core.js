@@ -4,6 +4,9 @@
 // para añadir contenido: basta con crear JSON en /content.
 // ---------------------------------------------------------------------------
 
+import { t, localize, locale } from './i18n.js';
+export { t, getLang } from './i18n.js';
+
 /** Raíz del sitio (funciona aunque la web se publique en una subcarpeta). */
 export const ROOT = new URL('../../', import.meta.url);
 export const url = (p) => new URL(p, ROOT).href;
@@ -19,7 +22,7 @@ export function getJSON(path) {
     cache.set(
       path,
       fetch(url(path), { cache: 'no-cache' }).then((r) => {
-        if (!r.ok) throw new Error(`${r.status} al cargar ${path}`);
+        if (!r.ok) throw new Error(`${r.status} ${path}`);
         return r.json();
       })
     );
@@ -27,12 +30,14 @@ export function getJSON(path) {
   return cache.get(path);
 }
 
-export const getSite = () => getJSON('content/sitio.json');
+/** Datos generales del sitio, ya traducidos al idioma activo. */
+export const getSite = async () => localize(await getJSON('content/sitio.json'));
 
 /**
  * Devuelve todos los elementos de una carpeta de /content.
  * La lista de ficheros sale de content/<carpeta>/_index.json, que generan
  * los scripts de /scripts. El id de cada elemento es su nombre de fichero.
+ * Los textos { "en": ..., "es": ... } se devuelven ya en el idioma activo.
  */
 export async function getCollection(name) {
   let files;
@@ -46,7 +51,7 @@ export async function getCollection(name) {
     files.map(async (f) => {
       try {
         const data = await getJSON(`content/${name}/${f}`);
-        return { ...data, id: f.replace(/\.json$/i, '') };
+        return { ...localize(data), id: f.replace(/\.json$/i, '') };
       } catch (e) {
         console.warn(`[web] No se pudo leer content/${name}/${f}:`, e.message);
         return null;
@@ -66,22 +71,22 @@ export const param = (n) => new URLSearchParams(location.search).get(n);
 
 export const PAGES = {
   inicio: 'index.html',
-  investigacion: 'investigacion.html',
-  proyectos: 'proyectos.html',
-  equipo: 'equipo.html',
-  publicaciones: 'publicaciones.html',
-  instalaciones: 'instalaciones.html',
-  noticias: 'noticias.html',
-  unete: 'unete.html',
-  contacto: 'contacto.html',
+  investigacion: 'research.html',
+  proyectos: 'projects.html',
+  equipo: 'team.html',
+  publicaciones: 'publications.html',
+  instalaciones: 'facilities.html',
+  noticias: 'news.html',
+  unete: 'join.html',
+  contacto: 'contact.html',
 };
 
 export const link = {
-  proyecto: (id) => `proyecto.html?id=${encodeURIComponent(id)}`,
-  persona: (id) => `persona.html?id=${encodeURIComponent(id)}`,
-  noticia: (id) => `noticia.html?id=${encodeURIComponent(id)}`,
-  linea: (id) => `investigacion.html#${encodeURIComponent(id)}`,
-  instalacion: (id) => `instalaciones.html#${encodeURIComponent(id)}`,
+  proyecto: (id) => `project.html?id=${encodeURIComponent(id)}`,
+  persona: (id) => `member.html?id=${encodeURIComponent(id)}`,
+  noticia: (id) => `news-item.html?id=${encodeURIComponent(id)}`,
+  linea: (id) => `research.html#${encodeURIComponent(id)}`,
+  instalacion: (id) => `facilities.html#${encodeURIComponent(id)}`,
 };
 
 // ---- Texto -----------------------------------------------------------------
@@ -140,7 +145,7 @@ export function fmtDate(s, style = 'long') {
   const opts = d
     ? { day: 'numeric', month: style === 'short' ? 'short' : 'long', year: 'numeric' }
     : { month: style === 'short' ? 'short' : 'long', year: 'numeric' };
-  return date.toLocaleDateString('es-ES', opts);
+  return date.toLocaleDateString(locale(), opts);
 }
 export const yearOf = (s) => (s ? String(s).slice(0, 4) : '');
 
@@ -151,50 +156,46 @@ export function initials(name = '') {
 
 // ---- Reglas de negocio -----------------------------------------------------
 
-export const CATEGORIAS = [
-  ['direccion', 'Dirección'],
-  ['profesorado', 'Profesorado'],
-  ['investigadores', 'Investigadores'],
-  ['doctorandos', 'Doctorandos'],
-  ['tecnicos', 'Personal técnico'],
-  ['estudiantes', 'Estudiantes'],
-  ['colaboradores', 'Colaboradores'],
-  ['alumni', 'Alumni'],
-];
+// Las claves (valores del campo "categoria", "tipo", "estado" de los JSON) no
+// cambian con el idioma; las etiquetas visibles salen del diccionario de i18n.js.
+export const CATEGORIAS = ['direccion', 'profesorado', 'investigadores', 'doctorandos', 'tecnicos', 'estudiantes', 'colaboradores', 'alumni'];
+export const catLabel = (k) => t(`cat.${k}`);
 
-export const TIPOS_PUB = {
-  articulo: 'Artículo',
-  congreso: 'Congreso',
-  libro: 'Libro',
-  capitulo: 'Capítulo',
-  tesis: 'Tesis',
-  patente: 'Patente',
-  informe: 'Informe técnico',
-  otro: 'Otro',
-};
+export const TIPOS_PUB = ['articulo', 'congreso', 'libro', 'capitulo', 'tesis', 'patente', 'informe', 'otro'];
+export const tipoPubLabel = (k) => (TIPOS_PUB.includes(k) ? t(`pub.${k}`) : k || t('pub.otro'));
 
 const today = () => new Date().toISOString().slice(0, 10);
 
 /** "activo" | "finalizado" | "proximo". Si el JSON no indica estado, se deduce de las fechas. */
 export function estadoProyecto(p) {
   if (p.estado) return p.estado;
-  const t = today();
-  if (p.inicio && String(p.inicio) > t) return 'proximo';
+  const hoy = today();
+  if (p.inicio && String(p.inicio) > hoy) return 'proximo';
   const fin = String(p.fin || '');
   const finCompleto = fin.length === 4 ? `${fin}-12-31` : fin.length === 7 ? `${fin}-31` : fin;
-  if (fin && finCompleto < t) return 'finalizado';
+  if (fin && finCompleto < hoy) return 'finalizado';
   return 'activo';
 }
-export const ESTADOS = { activo: 'En curso', finalizado: 'Finalizado', proximo: 'Próximamente' };
+export const ESTADOS = ['activo', 'proximo', 'finalizado'];
+export const estadoLabel = (k) => (ESTADOS.includes(k) ? t(`status.${k}`) : k);
 
 const byOrder = (a, b) => (a.orden ?? 999) - (b.orden ?? 999);
 
+// Apellido para ordenar: campo "apellidos" o, si falta, lo que sigue a la inicial en
+// "nombreCita" ("A. Cuéllar" → "Cuéllar"); en último caso, el nombre sin la primera palabra.
+const surname = (p) =>
+  p.apellidos ||
+  String(p.nombreCita || '').replace(/^(\p{Lu}\.[\s-]*)+/u, '') ||
+  String(p.nombre || '').split(/\s+/).slice(1).join(' ');
+
+// Por categoría y, dentro de cada una, por apellido ("orden" solo si se quiere forzar otro orden)
 export function sortPeople(list) {
-  const idx = Object.fromEntries(CATEGORIAS.map(([k], i) => [k, i]));
+  const idx = Object.fromEntries(CATEGORIAS.map((k, i) => [k, i]));
   return [...list].sort(
     (a, b) =>
       (idx[a.categoria] ?? 99) - (idx[b.categoria] ?? 99) ||
       byOrder(a, b) ||
+      surname(a).localeCompare(surname(b), 'es', { sensitivity: 'base' }) ||
       (a.nombre || '').localeCompare(b.nombre || '', 'es')
   );
 }
@@ -295,6 +296,10 @@ const ICONS = {
   flask: '<path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3M7 15h10"/>',
   orbit: '<circle cx="12" cy="12" r="2.5"/><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(-25 12 12)"/>',
   wave: '<path d="M2 12c2.5-5 5-5 7.5 0s5 5 7.5 0 3.5-4 5-2"/>',
+  // Controles del carrusel
+  image: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/>',
+  pause: '<path d="M9 5v14M15 5v14"/>',
+  play: '<path d="M7 4.5v15l12-7.5z"/>',
 };
 
 export const icon = (name, cls = '') =>
@@ -305,6 +310,14 @@ export const logoMark = () => `<svg class="logo-mark" viewBox="0 0 32 32" aria-h
   <ellipse cx="16" cy="16" rx="12" ry="5.2" transform="rotate(-18 16 16)" fill="none" stroke="var(--accent)" stroke-width="1.6"/>
   <path d="M5.5 18.2c3.2-5.6 12.4-6.8 21-2.4-8 1.2-14.6 2.8-21 2.4z" fill="var(--logo-wing, #fff)"/>
 </svg>`;
+
+/** Logos institucionales de assets/img/logos.svg (ancho y alto de cada uno).
+ *  Lo negro del logo toma el color del texto, así sirve en tema claro y oscuro. */
+const INST_LOGOS = { urjc: [358, 139], 'urjc-symbol': [64, 131], eif: [446, 113] };
+export const instLogo = (name, cls = '') => {
+  const [w, h] = INST_LOGOS[name];
+  return `<svg class="inst-logo ${cls}" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" aria-hidden="true"><use href="${url('assets/img/logos.svg')}#${name}" width="100%" height="100%"/></svg>`;
+};
 
 // ---- Componentes -----------------------------------------------------------
 
@@ -342,14 +355,15 @@ export function empty(text, folder) {
   return `<div class="empty">
     ${icon('orbit')}
     <p>${esc(text)}</p>
-    ${folder ? `<p class="mono small">Añade ficheros .json en <code>content/${esc(folder)}/</code></p>` : ''}
+    ${folder ? `<p class="mono small">${t('empty.add', esc(folder))}</p>` : ''}
   </div>`;
 }
 
-export function notFound(what, back) {
+/** @param message texto ya traducido, p. ej. t('nf.project') */
+export function notFound(message, back) {
   return `<section class="section"><div class="wrap narrow">
-    ${empty(`No se ha encontrado ${what}.`)}
-    <p class="center"><a class="btn" href="${back}">${icon('arrow-left')} Volver</a></p>
+    ${empty(`${message}.`)}
+    <p class="center"><a class="btn" href="${back}">${icon('arrow-left')} ${t('nf.back')}</a></p>
   </div></section>`;
 }
 
@@ -359,7 +373,7 @@ export function projectCard(p) {
   return `<a class="card proj-card reveal" href="${link.proyecto(p.id)}">
     <div class="card-cover">
       ${p.imagen ? img(p.imagen, p.titulo) : cover(p.id)}
-      <span class="badge status-${st}">${ESTADOS[st] || st}</span>
+      <span class="badge status-${st}">${esc(estadoLabel(st))}</span>
       ${p.acronimo ? `<span class="cover-acr">${esc(p.acronimo)}</span>` : ''}
     </div>
     <div class="card-body">
@@ -424,23 +438,34 @@ function toBibtex(p) {
 }
 
 /** @param members Set con los "nombreCita" de las personas del grupo (se resaltan). */
-export function pubItem(p, members = new Set()) {
+export function pubItem(p, members = new Map()) {
   bibRegistry.set(p.id, toBibtex(p));
+  // Autores del grupo en negrita y enlazados a su ficha
   const authors = (p.autores || [])
-    .map((a) => (members.has(a) ? `<strong>${esc(a)}</strong>` : esc(a)))
+    .map((a) => {
+      const id = members.get(a);
+      return id ? `<a class="pub-member" href="${link.persona(id)}"><strong>${esc(a)}</strong></a>` : esc(a);
+    })
     .join(', ');
-  const venue = [p.medio, p.volumen && `vol. ${p.volumen}`, p.numero && `n.º ${p.numero}`, p.paginas && `pp. ${p.paginas}`]
+  const venue = [
+    p.medio,
+    p.volumen && `${t('pub.vol')} ${p.volumen}`,
+    p.numero && `${t('pub.num')} ${p.numero}`,
+    // "pp." solo para rangos de páginas; un número de artículo (p. ej. 042002) va tal cual
+    p.paginas && (/[-–]/.test(p.paginas) ? `${t('pub.pp')} ${p.paginas}` : p.paginas),
+  ]
     .filter(Boolean)
     .map(esc)
     .join(', ');
   const links = [
     p.doi && `<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">DOI ${icon('external')}</a>`,
     p.pdf && `<a href="${esc(asset(p.pdf))}" target="_blank" rel="noopener">PDF ${icon('file')}</a>`,
-    p.url && `<a href="${esc(p.url)}" target="_blank" rel="noopener">Enlace ${icon('external')}</a>`,
+    p.url && `<a href="${esc(p.url)}" target="_blank" rel="noopener">${t('pub.link')} ${icon('external')}</a>`,
+    p.scholar && `<a href="${esc(p.scholar)}" target="_blank" rel="noopener">Scholar ${icon('external')}</a>`,
     `<button type="button" data-cite="${esc(p.id)}">BibTeX ${icon('quote')}</button>`,
   ].filter(Boolean);
   return `<article class="pub reveal">
-    <div class="pub-type"><span class="tag tag-${esc(p.tipo || 'otro')}">${esc(TIPOS_PUB[p.tipo] || p.tipo || 'Otro')}</span></div>
+    <div class="pub-type"><span class="tag tag-${esc(p.tipo || 'otro')}">${esc(tipoPubLabel(p.tipo))}</span></div>
     <div class="pub-main">
       <h3>${esc(p.titulo)}</h3>
       <p class="pub-authors">${authors}</p>
@@ -450,7 +475,9 @@ export function pubItem(p, members = new Set()) {
   </article>`;
 }
 
-export const memberNames = (people) => new Set(people.flatMap((p) => [p.nombreCita, ...(p.nombresCita || [])]).filter(Boolean));
+// Nombre de cita (y variantes) → id de la persona, para resaltar y enlazar autores del grupo
+export const memberNames = (people) =>
+  new Map(people.flatMap((p) => [p.nombreCita, ...(p.nombresCita || [])].filter(Boolean).map((n) => [n, p.id])));
 
 // ---- Varios ----------------------------------------------------------------
 

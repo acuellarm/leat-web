@@ -1,0 +1,7 @@
+{
+  "imagen": "",
+  "titulo": { "en": "[Facility photo]", "es": "[Foto de una instalación]" },
+  "texto": { "en": "[Short caption: what the image shows.]", "es": "[Pie breve: qué muestra la imagen.]" },
+  "credito": "[Credit]",
+  "orden": 1
+}

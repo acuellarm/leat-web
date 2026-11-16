@@ -1,8 +1,8 @@
-import { getCollection, esc, md, icon, link, pageHead, empty, avatar, sortByOrder, sortPeople, sortProjects, ESTADOS, estadoProyecto, img, setTitle } from '../core.js';
+import { getCollection, esc, md, icon, link, pageHead, empty, avatar, sortByOrder, sortPeople, sortProjects, estadoLabel, estadoProyecto, img, setTitle, t } from '../core.js';
 
 export default async function (app, site) {
   const cfg = site.paginas?.investigacion || {};
-  setTitle(site, cfg.titulo || 'Investigación');
+  setTitle(site, cfg.titulo || t('page.research.title'));
   const [lineas, proyectos, personas] = await Promise.all(['lineas', 'proyectos', 'personas'].map(getCollection));
 
   const sections = sortByOrder(lineas).map((l, i) => {
@@ -21,16 +21,16 @@ export default async function (app, site) {
         ${l.palabrasClave?.length ? `<div class="chips static">${l.palabrasClave.map((k) => `<span class="chip">${esc(k)}</span>`).join('')}</div>` : ''}
         ${
           projs.length
-            ? `<h4 class="mini-title">Proyectos</h4><ul class="link-list">${projs
+            ? `<h4 class="mini-title">${t('research.projects')}</h4><ul class="link-list">${projs
                 .map(
-                  (p) => `<li><a href="${link.proyecto(p.id)}"><span>${esc(p.acronimo ? `${p.acronimo} — ` : '')}${esc(p.titulo)}</span><span class="badge status-${estadoProyecto(p)}">${ESTADOS[estadoProyecto(p)]}</span></a></li>`
+                  (p) => `<li><a href="${link.proyecto(p.id)}"><span>${esc(p.acronimo ? `${p.acronimo} · ` : '')}${esc(p.titulo)}</span><span class="badge status-${estadoProyecto(p)}">${esc(estadoLabel(estadoProyecto(p)))}</span></a></li>`
                 )
                 .join('')}</ul>`
             : ''
         }
         ${
           people.length
-            ? `<h4 class="mini-title">Personas</h4><div class="avatar-row">${people
+            ? `<h4 class="mini-title">${t('research.people')}</h4><div class="avatar-row">${people
                 .map((p) => `<a href="${link.persona(p.id)}" title="${esc(p.nombre)}">${avatar(p, 'sm')}<span>${esc(p.nombre)}</span></a>`)
                 .join('')}</div>`
             : ''
@@ -40,8 +40,8 @@ export default async function (app, site) {
   });
 
   app.innerHTML = `
-    ${pageHead({ eyebrow: cfg.antetitulo || 'Investigación', title: cfg.titulo || 'Líneas de investigación', intro: cfg.intro, seed: 'investigacion' })}
+    ${pageHead({ eyebrow: cfg.antetitulo || t('page.research.eyebrow'), title: cfg.titulo || t('page.research.title'), intro: cfg.intro, seed: 'investigacion' })}
     <section class="section"><div class="wrap">
-      ${sections.length ? `<div class="line-list">${sections.join('')}</div>` : empty('Todavía no hay líneas de investigación.', 'lineas')}
+      ${sections.length ? `<div class="line-list">${sections.join('')}</div>` : empty(t('empty.lines'), 'lineas')}
     </div></section>`;
 }
