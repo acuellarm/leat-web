@@ -28,6 +28,7 @@
     "es": "Agustín Villa es Profesor Permanente Laboral en el área de **Ingeniería Aeroespacial** de la Universidad Rey Juan Carlos, donde imparte docencia desde 2019.\n\nSu investigación se centra en la mecánica de fluidos computacional y el modelado de turbulencia aplicado a la transferencia de calor. Se doctoró en 2020 por la Université catholique de Louvain, en colaboración con el von Karman Institute. Durante el doctorado trabajó en modelos RANS para la convección natural y la transferencia de calor turbulenta en fluidos de bajo número de Prandtl, como los metales líquidos, dentro de dos proyectos Horizon 2020 para la industria nuclear. En la URJC trabaja con el grupo en la simulación de flujos y transferencia de energía de interés aeroespacial."
   },
   "publicacionesSeleccionadas": [
+    "2026-lucas-gurney-flaps-jegtp",
     "2026-medina-active-flow-control-s809", "2023-saavedra-thermal-sensor-placement",
     {
       "tipo": "articulo",

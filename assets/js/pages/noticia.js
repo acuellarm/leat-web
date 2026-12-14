@@ -11,6 +11,8 @@ export default async function (app, site) {
   }
   setTitle(site, n.titulo);
   const otras = noticias.filter((x) => x.id !== id).slice(0, 3);
+  // Proyecto relacionado: se muestra su acrónimo (o el título), no el id del fichero.
+  const proy = n.proyecto ? (await getCollection('proyectos')).find((x) => x.id === n.proyecto) : null;
 
   app.innerHTML = `
   <article>
@@ -27,7 +29,7 @@ export default async function (app, site) {
       <div class="prose lg">${md(n.cuerpo)}</div>
       ${n.etiquetas?.length ? `<div class="chips static">${n.etiquetas.map((tag) => `<span class="chip">${esc(tag)}</span>`).join('')}</div>` : ''}
       ${n.enlace ? `<p><a class="btn" href="${esc(n.enlace)}" target="_blank" rel="noopener">${t('news.more')} ${icon('external')}</a></p>` : ''}
-      ${n.proyecto ? `<p class="small muted">${t('news.related')}: <a href="${link.proyecto(n.proyecto)}">${esc(n.proyecto)}</a></p>` : ''}
+      ${n.proyecto ? `<p class="small muted">${t('news.related')}: <a href="${link.proyecto(n.proyecto)}">${esc(proy?.acronimo || proy?.titulo || n.proyecto)}</a></p>` : ''}
     </div></section>
   </article>
   ${

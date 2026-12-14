@@ -1,0 +1,13 @@
+{
+  "tipo": "articulo",
+  "titulo": "Harnessing Wind Energy Through Optimal Active Fluid Gurney Flap Integration",
+  "autores": ["M. Lucas", "J. Saavedra", "A. Carbó", "A. Cuéllar", "N. Medina", "A. Villa"],
+  "anio": 2026,
+  "fecha": "2026-12-02",
+  "medio": "Journal of Engineering for Gas Turbines and Power",
+  "paginas": "e70050",
+  "doi": "10.1002/jegt.70050",
+  "scholar": "https://scholar.google.com/citations?view_op=view_citation&user=OBSxk08AAAAJ&citation_for_view=OBSxk08AAAAJ:qjMakFHDy7sC",
+  "personas": ["mario-lucas-jerez", "jorge-saavedra-garcia", "andreu-carbo-molina", "antonio-cuellar-martin", "nicolas-medina-tomas", "agustin-villa-ortiz"],
+  "proyectos": ["cfanaeh"]
+}

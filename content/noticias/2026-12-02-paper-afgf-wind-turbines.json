@@ -1,0 +1,22 @@
+{
+  "titulo": {
+    "en": "New paper on active fluid Gurney flaps for wind turbines",
+    "es": "Nuevo artículo sobre flaps Gurney fluídicos activos en aerogeneradores"
+  },
+  "fecha": "2026-12-02",
+  "resumen": {
+    "en": "The Journal of Engineering for Gas Turbines and Power publishes a study by the LEAT team on how to integrate active fluid Gurney flaps into wind turbine blades to raise their net power output.",
+    "es": "La revista Journal of Engineering for Gas Turbines and Power publica un estudio del equipo del LEAT sobre cómo integrar flaps Gurney fluídicos activos en las palas de un aerogenerador para aumentar la potencia neta que produce."
+  },
+  "cuerpo": {
+    "en": "The *Journal of Engineering for Gas Turbines and Power*, published by ASME, has released the paper [*Harnessing Wind Energy Through Optimal Active Fluid Gurney Flap Integration*](https://doi.org/10.1002/jegt.70050). The authors are Mario Lucas, Jorge Saavedra, Andreu Carbó, Antonio Cuéllar, Nicolás Medina and Agustín Villa, all members of the LEAT team.\n\nFixed devices such as Gurney flaps or vortex generators improve the performance of a blade, but they cannot adapt to the wind and they penalise the blade when they are not needed. An active fluid Gurney flap (AFGF) replaces the small fixed tab of a Gurney flap with a jet of air. With the jet on, the lift and the torque of the blade go up, and the higher the injection pressure, the larger the gain. With the jet off, the airfoil behaves like the original one, with no penalty at all.\n\nThe study first characterises the device with two-dimensional RANS simulations of the NREL S809 airfoil, for injection pressures between 0.5% and 3% above ambient. It then brings these results into a blade element model of the whole rotor and uses a genetic algorithm to find the injection pressure and the part of the blade where the actuator should work, counting the energy the actuator itself consumes. With the injection set optimally along the span and combined with pitch control, the AFGF increases the net power output of the turbine.\n\nThe paper sets out a design framework for bringing active flow control to wind turbines. It continues the group's work on the AFGF, which includes earlier papers in *Wind Energy* and the *Journal of Fluids Engineering*.",
+    "es": "La revista *Journal of Engineering for Gas Turbines and Power*, editada por ASME, ha publicado el artículo [*Harnessing Wind Energy Through Optimal Active Fluid Gurney Flap Integration*](https://doi.org/10.1002/jegt.70050). Lo firman Mario Lucas, Jorge Saavedra, Andreu Carbó, Antonio Cuéllar, Nicolás Medina y Agustín Villa, todos ellos miembros del equipo del LEAT.\n\nLos dispositivos fijos, como los flaps Gurney o los generadores de vórtices, mejoran el rendimiento de una pala, pero no se adaptan a las condiciones del viento y la penalizan cuando no hacen falta. Un flap Gurney fluídico activo (AFGF) sustituye la pequeña pestaña fija del flap Gurney por un chorro de aire. Con el chorro activado aumentan la sustentación y el par de la pala, y cuanto mayor es la presión de inyección, mayor es la mejora. Con el chorro apagado, el perfil se comporta como el original, sin ninguna penalización.\n\nEl estudio caracteriza primero el dispositivo con simulaciones RANS bidimensionales del perfil NREL S809, con presiones de inyección entre un 0,5 % y un 3 % por encima de la presión ambiente. Después incorpora esos resultados a un modelo del rotor completo basado en la teoría del elemento de pala y emplea un algoritmo genético para encontrar la presión de inyección y la zona de la pala en la que debe actuar el dispositivo, teniendo en cuenta la energía que consume el propio actuador. Con una inyección óptima a lo largo de la envergadura, combinada con el control de paso, el AFGF aumenta la potencia neta que produce el aerogenerador.\n\nEl trabajo propone un marco de diseño para llevar el control activo de flujo a los aerogeneradores. Además, continúa la línea del grupo sobre el AFGF, que incluye artículos anteriores en *Wind Energy* y en *Journal of Fluids Engineering*."
+  },
+  "etiquetas": [
+    { "en": "Publication", "es": "Publicación" },
+    { "en": "Wind energy", "es": "Energía eólica" },
+    { "en": "Active flow control", "es": "Control activo de flujo" }
+  ],
+  "enlace": "https://doi.org/10.1002/jegt.70050",
+  "proyecto": "cfanaeh"
+}

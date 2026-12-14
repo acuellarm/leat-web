@@ -43,6 +43,7 @@
     "es": "Jorge Saavedra es Profesor Titular de Universidad en el área de **Ingeniería Aeroespacial** de la Universidad Rey Juan Carlos, donde imparte docencia desde 2019. Dirige el **Laboratorio de Experimentación Aero Termodinámica (LEAT)** y forma parte del **Grupo de Investigación en Sistemas Aeroespaciales y Transporte (GISAT-ASTRG)**.\n\nSu investigación abarca la aerotermodinámica experimental y numérica, desde herramientas computacionales para flujos turbulentos hasta ensayos en régimen subsónico, transónico e hipersónico. En la Purdue University lideró el diseño y la construcción de un túnel de viento de flujo compresible. Tras doctorarse con una tesis sobre control de flujo con gradiente de presión adverso, una beca del United States Department of Energy le permitió desarrollar una metodología no intrusiva para caracterizar la transferencia de calor en turbinas de alta presión.\n\nEn el campus de Fuenlabrada ha liderado el diseño y la puesta en marcha de una instalación experimental aerotermodinámica que cubre números de Reynolds entre 50.000 y 1.500.000 y números de Mach entre 0,05 y 3. Actualmente dirige proyectos de control de flujo activo y codirige trabajos sobre nuevos ciclos de operación para aerorreactores más eficientes."
   },
   "publicacionesSeleccionadas": [
+    "2026-lucas-gurney-flaps-jegtp",
     "2026-avila-branch-and-bound-gas-turbines", "2026-lucas-gurney-flaps-wind-energy", "2026-medina-dynamic-heat-flux-hpt",
     {
       "tipo": "articulo",

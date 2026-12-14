@@ -8,8 +8,8 @@
   "telefono": "",
   "despacho": "",
   "web": {
-    "en": "https://acuellar97.github.io/web-personal/",
-    "es": "https://acuellar97.github.io/web-personal/?lang=es"
+    "en": "https://acuellarm.github.io/web-personal/",
+    "es": "https://acuellarm.github.io/web-personal/?lang=es"
   },
   "resumen": {
     "en": "Antonio works between *experimental aerodynamics* and machine learning. He runs wind-tunnel experiments with techniques such as PIV and infrared thermography, processes the data they produce, and develops neural networks to study the dynamics of turbulent flows.",
@@ -47,6 +47,7 @@
     "es": "Antonio Cuéllar es Profesor Ayudante Doctor en el área de **Ingeniería Aeroespacial** de la Universidad Rey Juan Carlos, en la Escuela de Ingeniería de Fuenlabrada (EIF). Forma parte del **Grupo de Investigación en Sistemas Aeroespaciales y Transporte (GISAT-ASTRG)** y trabaja en el **Laboratorio de Experimentación Aero Termodinámica (LEAT)**.\n\nSe doctoró en Ingeniería Aeroespacial por la Universidad Carlos III de Madrid con la tesis [*AI-based sensing of turbulent wall-bounded flows*](https://e-archivo.uc3m.es/entities/publication/2098487e-636b-4524-bce8-40dd73a35807), calificada con Sobresaliente *Cum Laude* y Mención Internacional. En ella desarrolló redes generativas adversarias tridimensionales capaces de reconstruir el campo de velocidad de un flujo turbulento a partir de sensores no intrusivos embebidos en la pared."
   },
   "publicacionesSeleccionadas": [
+    "2026-lucas-gurney-flaps-jegtp",
     "2026-medina-active-flow-control-s809",
     {
       "tipo": "articulo",

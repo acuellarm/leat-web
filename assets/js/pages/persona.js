@@ -36,7 +36,7 @@ export default async function (app, site) {
 
   // Proyectos del grupo en los que participa + otros proyectos indicados en su JSON
   // (sin duplicar: se compara referencia, acrónimo y título)
-  const projs = sortProjects(proyectos.filter((x) => x.ip?.includes(p.id) || x.miembros?.includes(p.id)));
+  const projs = sortProjects(proyectos.filter((x) => x.ip?.includes(p.id) || x.miembros?.includes(p.id) || x.equipoTrabajo?.includes(p.id)));
   const projKeys = new Set(projs.flatMap((x) => [norm(x.referencia), norm(x.acronimo), norm(x.titulo)]).filter(Boolean));
   const otrosProyectos = (p.proyectosExternos || []).filter(
     (x) => x.titulo && ![x.referencia, x.acronimo, x.titulo].some((v) => v && projKeys.has(norm(v)))

@@ -173,6 +173,8 @@ const STRINGS = {
     'project.goals': 'Objectives',
     'project.gallery': 'Gallery',
     'project.team': 'Team',
+    'project.researchTeam': 'Research team',
+    'project.workTeam': 'Work team',
     'project.partners': 'Partners',
     'project.pubs': 'Publications',
 
@@ -355,6 +357,8 @@ const STRINGS = {
     'project.goals': 'Objetivos',
     'project.gallery': 'Galería',
     'project.team': 'Equipo',
+    'project.researchTeam': 'Equipo de investigación',
+    'project.workTeam': 'Equipo de trabajo',
     'project.partners': 'Socios',
     'project.pubs': 'Publicaciones',
 

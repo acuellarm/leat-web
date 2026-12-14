@@ -75,7 +75,7 @@ Los elementos se enlazan entre sí por su identificador (= nombre de fichero sin
 
 | Campo                             | Apunta a                 |
 |-----------------------------------|--------------------------|
-| `proyectos/*.ip`, `.miembros`     | `personas/`              |
+| `proyectos/*.ip`, `.miembros`, `.equipoTrabajo` | `personas/` |
 | `*.lineas`                        | `lineas/`                |
 | `publicaciones/*.personas`        | `personas/`              |
 | `publicaciones/*.proyectos`       | `proyectos/`             |
@@ -103,7 +103,7 @@ publicaciones, cada proyecto muestra su equipo y sus publicaciones, y cada líne
 | `metricas`, `metricasNota` | Lista de `{ "nombre", "valor" }` (citas, índice h…) y la fuente/fecha |
 | `bio` | Biografía (Markdown) |
 | `publicacionesSeleccionadas` | Las 3-5 publicaciones más relevantes (algo más en perfiles muy destacados). Son las únicas que salen en la ficha. Para una del grupo basta su id (nombre del fichero de `publicaciones/` sin `.json`); para una externa, la ficha completa con los mismos campos que `publicaciones/`. Si se deja vacío, salen las 5 más recientes del grupo en las que aparece |
-| `proyectosExternos` | Proyectos ajenos al grupo: `{ "titulo", "descripcion", "financiador", "periodo", "referencia", "web" }`. Los del grupo salen solos (campo `ip`/`miembros` del proyecto) |
+| `proyectosExternos` | Proyectos ajenos al grupo: `{ "titulo", "descripcion", "financiador", "periodo", "referencia", "web" }`. Los del grupo salen solos (campo `ip`/`miembros`/`equipoTrabajo` del proyecto) |
 | `trayectoria` | Secciones libres (`"seccion": "Formación"`, «Experiencia», «Estancias»…) con `items` `{ "periodo", "titulo", "lugar", "detalle" }` |
 
 Todos los bloques son opcionales: si un campo falta o está vacío, la sección no aparece. Así, la
@@ -112,7 +112,9 @@ misma ficha sirve para quien tiene web personal y muchos datos y para quien solo
 ### `proyectos/`
 `titulo`, `acronimo`, `resumen` (para la tarjeta), `descripcion` (Markdown), `objetivos` (lista),
 `inicio` / `fin` (`AAAA-MM-DD`), `financiador`, `programa`, `referencia`, `presupuesto`,
-`ip` / `miembros` (ids de personas), `ipExterno` (nombres de IP de fuera del grupo), `lineas`,
+`ip` / `miembros` (ids de personas), `equipoTrabajo` (ids de quienes están en el equipo de trabajo y no en el
+de investigación, p. ej. predoctorales; si lo hay, la página separa «Equipo de investigación» y «Equipo de trabajo»),
+`ipExterno` (nombres de IP de fuera del grupo), `lineas`,
 `socios` (texto u objetos `{ "nombre", "web", "logo" }`), `imagen`, `galeria` (rutas u objetos `{ "src", "pie" }`),
 `logoFinanciador`, `agradecimiento`, `web`, `destacado` (sale en la portada).
 El **estado** (en curso / finalizado / próximamente) se calcula a partir de las fechas; si quieres forzarlo, usa `"estado": "activo" | "finalizado" | "proximo"`.

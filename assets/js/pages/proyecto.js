@@ -17,6 +17,8 @@ export default async function (app, site) {
   const byId = Object.fromEntries(personas.map((x) => [x.id, x]));
   const ips = (p.ip || []).map((i) => byId[i]).filter(Boolean);
   const team = sortPeople((p.miembros || []).map((i) => byId[i]).filter(Boolean));
+  // Equipo de trabajo (p. ej. predoctorales): bloque aparte. Si existe, el de arriba pasa a llamarse «Equipo de investigación».
+  const workTeam = sortPeople((p.equipoTrabajo || []).map((i) => byId[i]).filter(Boolean));
   const related = sortPubs(pubs.filter((x) => x.proyectos?.includes(p.id)));
   const ls = lineas.filter((l) => p.lineas?.includes(l.id));
   const st = estadoProyecto(p);
@@ -63,7 +65,8 @@ export default async function (app, site) {
               .join('')}</div>`
           : ''
       }
-      ${team.length ? `<h2 class="h-sub">${t('project.team')}</h2><div class="grid people-grid">${team.map(personCard).join('')}</div>` : ''}
+      ${team.length ? `<h2 class="h-sub">${t(workTeam.length ? 'project.researchTeam' : 'project.team')}</h2><div class="grid people-grid">${team.map(personCard).join('')}</div>` : ''}
+      ${workTeam.length ? `<h2 class="h-sub">${t('project.workTeam')}</h2><div class="grid people-grid">${workTeam.map(personCard).join('')}</div>` : ''}
       ${
         p.socios?.length
           ? `<h2 class="h-sub">${t('project.partners')}</h2><ul class="partner-list">${p.socios
