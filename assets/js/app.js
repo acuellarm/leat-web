@@ -29,9 +29,11 @@ async function render() {
   if (typeof cleanup === 'function') cleanup();
   cleanup = null;
   try {
+    const modP = (pages[page] || pages[404])(); // el código de la página se descarga a la vez que sitio.json
+    modP.catch(() => {});
     const site = await getSite();
     renderLayout(site, page);
-    const mod = await (pages[page] || pages[404])();
+    const mod = await modP;
     cleanup = await mod.default(app, site);
     document.body.classList.toggle(
       'dark-top',
